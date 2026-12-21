@@ -3,884 +3,1316 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>English Portal - MA Islamic Centre Cirebon</title>
-    <!-- Tailwind CSS CDN -->
+    <title>Kumpulan Doa - Doa Manasik Haji KBIHU ISLAMIC CENTRE</title>
+    
+    <!-- Tailwind CSS -->
     <script src="https://cdn.tailwindcss.com"></script>
     <script>
         tailwind.config = {
+            darkMode: 'class',
             theme: {
                 extend: {
                     colors: {
-                        cream: {
-                            50: '#FDFCFB',
-                            100: '#FAF7F2',
-                            200: '#F3EDE2',
-                            300: '#E8DCC4',
-                            400: '#DECBA7',
+                        emerald: {
+                            50: '#ecfdf5',
+                            100: '#d1fae5',
+                            600: '#059669',
+                            700: '#047857',
+                            800: '#065f46',
+                            900: '#064e3b',
                         },
-                        sage: {
-                            50: '#F4F7F6',
-                            100: '#E9EFEF',
-                            200: '#CCDCDA',
-                            300: '#ADC4C1',
-                        },
-                        luxury: {
-                            gold: '#C5A880',
-                            darkGold: '#9E8259',
-                            charcoal: '#2D312E',
-                            stone: '#4D4F4C'
+                        gold: {
+                            400: '#fbbf24',
+                            500: '#f59e0b',
+                            600: '#d97706',
                         }
+                    },
+                    fontFamily: {
+                        arabic: ['Amiri', 'Scheherazade New', 'serif'],
+                        sans: ['Inter', 'sans-serif']
                     }
                 }
             }
         }
     </script>
-    <!-- Premium Google Fonts: Playfair Display for Luxury Serif & Inter for Clean Sans-serif -->
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,400&display=swap" rel="stylesheet">
+
+    <!-- Google Fonts: Amiri & Inter -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Amiri:ital,wght@0,400;0,700;1,400&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    
     <!-- FontAwesome Icons -->
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-    <!-- SheetJS for Excel Importer -->
-    <script src="https://cdn.jsdelivr.net/npm/xlsx@0.18.5/dist/xlsx.full.min.js"></script>
+
     <style>
-        body {
-            font-family: 'Inter', sans-serif;
-            background-color: #FAF7F2;
+        .font-arabic {
+            font-family: 'Amiri', 'Scheherazade New', serif;
+            line-height: 2.2;
+            direction: rtl;
         }
-        .font-serif {
-            font-family: 'Playfair Display', serif;
-        }
-        .luxury-shadow {
-            box-shadow: 0 20px 40px -15px rgba(197, 168, 128, 0.15);
-        }
-        .pastel-glow-hover:hover {
-            box-shadow: 0 15px 30px -10px rgba(197, 168, 128, 0.25);
-            border-color: rgba(197, 168, 128, 0.4);
-        }
-        /* Custom scrollbar for beautiful look */
+        /* Custom scrollbar */
         ::-webkit-scrollbar {
             width: 8px;
+            height: 8px;
         }
         ::-webkit-scrollbar-track {
-            background: #FAF7F2;
+            background: rgba(0, 0, 0, 0.05);
         }
         ::-webkit-scrollbar-thumb {
-            background: #E8DCC4;
-            border-radius: 99px;
+            background: #047857;
+            border-radius: 4px;
         }
     </style>
+<style id="skin">
+@import url('https://fonts.googleapis.com/css2?family=Nunito:wght@500;700;800;900&display=swap');
+:root{--bg:#f4fbfb;--card:#fff;--ink:#263b47;--mute:#7d929c;--line:#e3eff0;--a:#4bbfbb;--b:#5aaed6;--deep:#17808a;--gold:#ffd55c;color-scheme:light}
+.dark{--bg:#10191f;--card:#19262e;--ink:#e6f2f3;--mute:#8fa6ae;--line:#28393f;--a:#2c9c99;--b:#2f7699;--deep:#72d6d2;color-scheme:dark}
+body{font-family:Nunito,sans-serif!important;background:var(--bg)!important;color:var(--ink)!important}
+#side{display:none}
+header{background:var(--card)!important;color:var(--ink)!important;box-shadow:none!important;border-color:var(--line)!important}
+header h1{color:var(--deep)!important}header p{color:var(--mute)!important}
+header button{background:var(--bg)!important;color:var(--deep)!important;border-color:var(--line)!important;border-radius:12px!important}
+header .bg-emerald-900\/60{background:var(--bg)!important;border-color:var(--line)!important}
+header #fontSizeLabel{color:var(--ink)!important}
+header .bg-gold-500{background:linear-gradient(145deg,var(--a),var(--b))!important;color:#fff!important;border:0!important}
+body>section{background:transparent!important;box-shadow:none!important;border:0!important;color:var(--ink)!important;padding-bottom:0!important}
+#searchInput,#pageSelect{background:var(--card)!important;color:var(--ink)!important;border-color:var(--line)!important}
+#searchInput::placeholder{color:var(--mute)!important}
+body>section .text-emerald-200,body>section .text-emerald-300{color:var(--mute)!important}
+body>section .bg-emerald-950.p-1{background:var(--card)!important;border-color:var(--line)!important}
+#btnViewCards.bg-amber-500,#btnViewPages.bg-amber-500{background:var(--a)!important;color:#fff!important}
+#categoryContainer button{background:var(--card)!important;color:var(--mute)!important;border:1px solid var(--line)!important;transform:none!important;box-shadow:none!important;flex-shrink:0}
+#categoryContainer button.bg-amber-400{background:var(--a)!important;color:#fff!important}
+#hero{display:grid;grid-template-columns:2fr 1fr;gap:16px;margin-bottom:20px}
+.train{position:relative;overflow:hidden;border-radius:22px;padding:22px;color:#fff;background:linear-gradient(120deg,var(--a),var(--b))}
+.train b{display:block;font-size:64px;line-height:1.1;font-weight:900}
+.train .t{font-weight:800;color:#fff3c4}
+.train svg{position:absolute;right:0;bottom:8px;width:65%;height:75%;pointer-events:none}
+.ringcard{background:var(--card);border:1px solid var(--line);border-radius:22px;padding:16px;text-align:center;font-weight:800}
+#ring{width:96px;height:96px;margin:8px auto;border-radius:50%;display:grid;place-items:center;background:conic-gradient(var(--a) var(--p,0%),var(--line) 0)}
+#ring span{width:74px;height:74px;border-radius:50%;background:var(--card);display:grid;place-items:center;font-size:22px;color:var(--deep)}
+.ringcard button{background:var(--gold);color:#4a3a00;border-radius:12px;padding:7px 14px;font-size:13px}
+#prayerCardsGrid>div{background:var(--card)!important;border:1px solid var(--line)!important;border-radius:22px!important;box-shadow:0 8px 24px -18px #17808a80!important}
+#prayerCardsGrid .bg-emerald-800{background:var(--a)!important;color:#fff!important}
+footer{background:transparent!important;border-color:var(--line)!important;color:var(--mute)!important}
+footer h2{color:var(--ink)!important}footer p{color:var(--mute)!important;border-color:var(--line)!important}
+@media(min-width:1024px){
+ body{padding-left:250px}
+ #side{display:flex;flex-direction:column;position:fixed;inset:14px auto 14px 14px;width:222px;border-radius:26px;background:linear-gradient(170deg,var(--a),var(--b));color:#fff;padding:24px 0 16px 16px;z-index:45;overflow-y:auto}
+ #side strong{font-size:22px;font-weight:900;margin:0 0 22px 8px}#side strong i{color:var(--gold);margin-right:8px}
+ #side #categoryContainer{flex-direction:column;align-items:stretch;gap:4px;margin:0;padding:0;overflow:visible}
+ #side #categoryContainer>*{margin:0}
+ #side #categoryContainer button{background:transparent!important;border:0!important;color:#fff!important;border-radius:22px 0 0 22px!important;padding:11px 14px;text-align:left;white-space:normal}
+ #side #categoryContainer button.bg-amber-400{background:var(--bg)!important;color:var(--deep)!important}
+}
+#mode{margin:auto 16px 0 0;padding:9px;border-radius:20px;background:#0000002b;font-weight:800;flex-shrink:0}
+@media(max-width:640px){#hero{grid-template-columns:1fr}.train b{font-size:48px}}
+</style>
 </head>
-<body class="text-luxury-charcoal flex flex-col min-h-screen selection:bg-cream-300 selection:text-luxury-charcoal">
+<body class="bg-slate-50 text-slate-800 dark:bg-slate-900 dark:text-slate-100 transition-colors duration-200 min-h-screen flex flex-col font-sans">
 
-    <!-- HIGH-CLASS LUXURY HEADER -->
-    <header class="bg-cream-100/90 backdrop-blur-md border-b border-cream-200 sticky top-0 z-40 transition-all">
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-            <div class="flex justify-between items-center h-24">
-                <!-- Branding -->
-                <div class="flex items-center space-x-4">
-                    <div class="w-14 h-14 rounded-2xl bg-gradient-to-tr from-luxury-gold to-luxury-darkGold flex items-center justify-center text-white text-2xl font-bold shadow-lg shadow-luxury-gold/20 border border-white/20">
-                        <i class="fa-solid fa-feather-pointed"></i>
+    <aside id="side"><strong><i class="fa-solid fa-kaaba"></i>Manasik</strong><button id="mode" onclick="toggleDarkMode()">Mode gelap</button></aside>
+<!-- HEADER NAVBAR -->
+    <header class="sticky top-0 z-40 bg-emerald-800 text-white shadow-lg border-b border-emerald-700/50 backdrop-blur-md bg-opacity-95">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-3">
+            <div class="flex items-center justify-between gap-2">
+                <!-- Brand Title & Logo -->
+                <div class="flex items-center space-x-3 cursor-pointer" onclick="resetFilters()">
+                    <div class="w-10 h-10 rounded-full bg-gold-500 flex items-center justify-center text-emerald-900 font-bold text-xl shadow-md border-2 border-emerald-200">
+                        <i class="fa-solid fa-kaaba"></i>
                     </div>
                     <div>
-                        <h1 class="text-xl font-extrabold tracking-wide text-luxury-charcoal font-serif leading-tight">ENGLISH PORTAL</h1>
-                        <p class="text-[10px] text-luxury-darkGold font-bold tracking-widest uppercase">MA Islamic Centre Cirebon</p>
+                        <h1 class="text-base sm:text-lg font-bold leading-tight tracking-wide text-amber-200">KBIHU ISLAMIC CENTRE</h1>
+                        <p class="text-xs text-emerald-100 font-medium">Kabupaten Cirebon • Doa Manasik Haji & Umrah</p>
                     </div>
                 </div>
 
-                <!-- Desktop Menu -->
-                <nav class="hidden md:flex items-center space-x-8">
-                    <a href="#dashboard" class="text-luxury-stone hover:text-luxury-gold font-semibold transition-colors text-sm">Dashboard Materi</a>
-                    <a href="#footer-kontak" class="text-luxury-stone hover:text-luxury-gold font-semibold transition-colors text-sm">Hubungi Guru</a>
-                    <button onclick="openLoginModal()" class="bg-gradient-to-r from-[#2F4F4F] to-[#406969] hover:brightness-110 text-white px-6 py-3 rounded-2xl font-bold transition-all flex items-center space-x-2 shadow-md shadow-emerald-950/10 text-sm">
-                        <i class="fa-solid fa-user-lock"></i>
-                        <span>Panel Admin</span>
-                    </button>
-                </nav>
+                <!-- Right Quick Utilities -->
+                <div class="flex items-center space-x-2">
+                    <!-- Font Size Controls -->
+                    <div class="hidden md:flex items-center bg-emerald-900/60 rounded-lg p-1 border border-emerald-700">
+                        <button onclick="changeFontSize(-2)" title="Kecilkan Teks Arab" class="px-2 py-1 text-xs hover:bg-emerald-700 rounded transition"><i class="fa-solid fa-minus"></i> A</button>
+                        <span class="text-xs px-2 font-mono text-amber-300" id="fontSizeLabel">24px</span>
+                        <button onclick="changeFontSize(2)" title="Besarkan Teks Arab" class="px-2 py-1 text-xs hover:bg-emerald-700 rounded transition"><i class="fa-solid fa-plus"></i> A</button>
+                    </div>
 
-                <!-- Mobile menu control -->
-                <div class="md:hidden flex items-center space-x-2">
-                    <button onclick="openLoginModal()" class="p-2.5 text-luxury-gold hover:text-luxury-darkGold transition-colors" title="Admin Panel">
-                        <i class="fa-solid fa-user-lock text-xl"></i>
+                    <!-- Bookmark View Toggle -->
+                    <button id="btnBookmarkToggle" onclick="toggleBookmarksOnly()" class="p-2 rounded-lg bg-emerald-700/50 hover:bg-emerald-700 text-amber-300 transition flex items-center gap-1 text-xs sm:text-sm font-medium border border-emerald-600">
+                        <i class="fa-solid fa-bookmark"></i>
+                        <span class="hidden sm:inline">Favorit</span>
+                        <span id="bookmarkBadge" class="bg-amber-400 text-emerald-950 px-1.5 py-0.5 rounded-full text-xs font-bold">0</span>
                     </button>
-                    <button id="mobile-menu-btn" class="p-2.5 text-luxury-charcoal hover:text-luxury-gold focus:outline-none">
-                        <i class="fa-solid fa-bars-staggered text-2xl"></i>
+
+                    <!-- Digital Tasbih Modal Trigger -->
+                    <button onclick="openTasbihModal()" class="p-2 rounded-lg bg-amber-500 hover:bg-amber-400 text-emerald-950 transition flex items-center gap-1.5 text-xs sm:text-sm font-bold shadow">
+                        <i class="fa-solid fa-calculator"></i>
+                        <span class="hidden sm:inline">Counter Tasbih</span>
+                    </button>
+
+                    <!-- Dark Mode Toggle -->
+                    <button onclick="toggleDarkMode()" class="p-2 rounded-lg bg-emerald-700/50 hover:bg-emerald-700 text-amber-200 transition">
+                        <i id="themeIcon" class="fa-solid fa-moon"></i>
                     </button>
                 </div>
             </div>
         </div>
-        
-        <!-- Mobile Navigation Drawer -->
-        <div id="mobile-menu" class="hidden md:hidden bg-cream-100 border-b border-cream-200 px-4 pt-2 pb-6 space-y-2">
-            <a href="#dashboard" class="block px-4 py-3 rounded-xl text-luxury-stone hover:bg-cream-200 hover:text-luxury-charcoal font-semibold" onclick="toggleMobileMenu()">Dashboard Materi</a>
-            <a href="#footer-kontak" class="block px-4 py-3 rounded-xl text-luxury-stone hover:bg-cream-200 hover:text-luxury-charcoal font-semibold" onclick="toggleMobileMenu()">Hubungi Guru</a>
-            <button onclick="toggleMobileMenu(); openLoginModal()" class="w-full text-left px-4 py-3 rounded-xl text-white font-bold bg-[#2F4F4F] hover:bg-[#406969] flex items-center space-x-2">
-                <i class="fa-solid fa-user-lock"></i>
-                <span>Masuk Panel Admin</span>
-            </button>
-        </div>
     </header>
 
-    <!-- SOPHISTICATED HERO SECTION -->
-    <section class="relative overflow-hidden py-20 lg:py-28 bg-gradient-to-b from-cream-100 via-sage-50 to-cream-100">
-        <!-- Floating artistic delicate circles for elegant texture -->
-        <div class="absolute top-10 left-10 w-72 h-72 bg-cream-300/30 rounded-full blur-3xl -z-10"></div>
-        <div class="absolute bottom-10 right-10 w-96 h-96 bg-sage-200/40 rounded-full blur-3xl -z-10"></div>
+    <!-- SEARCH & CATEGORY FILTER BAR -->
+    <section class="bg-emerald-900 text-white py-6 px-4 shadow-inner border-b border-emerald-700">
+        <div class="max-w-7xl mx-auto space-y-4">
+            <div class="flex flex-col md:flex-row gap-3 items-center justify-between">
+                
+                <!-- Search Box -->
+                <div class="relative w-full md:w-1/2">
+                    <div class="absolute inset-y-0 left-0 pl-3 flex items-center pointer-events-none text-emerald-300">
+                        <i class="fa-solid fa-magnifying-glass"></i>
+                    </div>
+                    <input type="text" id="searchInput" oninput="handleSearch()" 
+                           placeholder="Cari nama doa, teks arab, atau kata kunci..." 
+                           class="w-full pl-10 pr-10 py-2.5 rounded-xl bg-emerald-950/70 border border-emerald-600/80 text-white placeholder-emerald-300/70 focus:outline-none focus:ring-2 focus:ring-amber-400 text-sm">
+                    <button id="btnClearSearch" onclick="clearSearch()" class="hidden absolute inset-y-0 right-0 pr-3 flex items-center text-emerald-300 hover:text-white">
+                        <i class="fa-solid fa-circle-xmark"></i>
+                    </button>
+                </div>
 
-        <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10 text-center">
-            <span class="inline-flex items-center px-4 py-2 rounded-full text-xs font-bold bg-white border border-cream-300 text-luxury-darkGold uppercase tracking-widest mb-6 shadow-sm">
-                ✨ High-Class Learning Environment
-            </span>
-            
-            <h2 class="text-4xl sm:text-6xl font-extrabold text-luxury-charcoal font-serif tracking-tight leading-tight max-w-4xl mx-auto">
-                Discover the Grace of <br>
-                <span class="text-transparent bg-clip-text bg-gradient-to-r from-luxury-darkGold via-[#8c7453] to-luxury-gold italic font-normal">English Literature</span>
-            </h2>
-            
-            <p class="text-luxury-stone text-base sm:text-lg max-w-2xl mx-auto mt-6 leading-relaxed">
-                Selamat datang di platform digital resmi pembelajaran Bahasa Inggris MA Islamic Centre Cirebon. Portal ini dirancang khusus untuk memfasilitasi akses materi ajar yang sistematis dan modern.
-            </p>
+                <!-- Page Jump Dropdown -->
+                <div class="flex items-center gap-2 w-full md:w-auto justify-end">
+                    <label for="pageSelect" class="text-xs sm:text-sm font-medium text-emerald-200 whitespace-nowrap"><i class="fa-solid fa-book-open mr-1"></i>Halaman PDF:</label>
+                    <select id="pageSelect" onchange="filterByPage(this.value)" class="bg-emerald-950 border border-emerald-600 text-amber-200 font-semibold text-sm rounded-xl px-3 py-2 focus:outline-none focus:ring-2 focus:ring-amber-400">
+                        <option value="ALL">Semua Halaman (1-48)</option>
+                        <!-- Options generated dynamically -->
+                    </select>
 
-            <div class="flex flex-wrap justify-center gap-4 pt-10">
-                <a href="#dashboard" class="bg-gradient-to-r from-luxury-gold to-luxury-darkGold hover:brightness-110 text-white font-bold px-8 py-4 rounded-2xl shadow-lg shadow-luxury-gold/20 transition-all flex items-center space-x-2 border border-white/20">
-                    <i class="fa-solid fa-circle-play"></i>
-                    <span>Akses Materi Kelas</span>
-                </a>
-                <a href="#footer-kontak" class="bg-white hover:bg-cream-100 border border-cream-300 text-luxury-charcoal font-bold px-8 py-4 rounded-2xl shadow-sm transition-all flex items-center space-x-2">
-                    <span>Hubungi Kontak Resmi</span>
-                    <i class="fa-solid fa-paper-plane"></i>
-                </a>
+                    <!-- View Switcher (Cards vs Page View) -->
+                    <div class="flex bg-emerald-950 p-1 rounded-xl border border-emerald-700">
+                        <button id="btnViewCards" onclick="setViewMode('cards')" class="px-3 py-1.5 rounded-lg text-xs font-semibold bg-amber-500 text-emerald-950 transition"><i class="fa-solid fa-grip mr-1"></i>Kartu</button>
+                        <button id="btnViewPages" onclick="setViewMode('pages')" class="px-3 py-1.5 rounded-lg text-xs font-semibold text-emerald-200 hover:text-white transition"><i class="fa-solid fa-book mr-1"></i>Buku</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Horizontal Scroll Category Chips -->
+            <div class="flex items-center space-x-2 overflow-x-auto pb-2 scrollbar-none pt-1" id="categoryContainer">
+                <!-- Categories populated by JS -->
             </div>
         </div>
     </section>
 
-    <!-- MAIN STUDENT DASHBOARD -->
-    <main class="flex-grow max-w-7xl w-full mx-auto px-4 sm:px-6 lg:px-8 py-16" id="dashboard">
+    <!-- MAIN CONTENT AREA -->
+    <main class="flex-grow max-w-7xl mx-auto w-full px-4 sm:px-6 lg:px-8 py-6">
         
-        <!-- Welcome Title & Search Column -->
-        <div class="flex flex-col lg:flex-row lg:items-center lg:justify-between gap-6 mb-12">
+        <div id="hero">
+<div class="train"><div class="t">Kumpulan doa manasik</div><b id="total">0</b><div>doa haji dan umrah</div>
+<svg viewBox="0 0 300 100" preserveAspectRatio="none" aria-hidden="true"><path d="M0 80C40 90 50 30 90 40S140 95 180 65S220 5 250 30S280 75 300 55" fill="none" stroke="#fff" stroke-width="3" opacity=".6"/></svg></div>
+<div class="ringcard">Doa favorit<div id="ring"><span id="fav">0</span></div><button onclick="openTasbihModal()">Buka tasbih</button></div>
+</div>
+<!-- Status Bar & Result Counter -->
+        <div class="flex flex-wrap items-center justify-between gap-2 mb-4 pb-3 border-b border-slate-200 dark:border-slate-800 text-xs sm:text-sm text-slate-600 dark:text-slate-400">
             <div>
-                <h3 class="text-3xl font-bold font-serif text-luxury-charcoal flex items-center gap-3">
-                    <i class="fa-solid fa-palette text-luxury-gold"></i>
-                    <span>Daftar Modul Pembelajaran</span>
-                </h3>
-                <p class="text-luxury-stone text-sm mt-1">Gunakan saringan di bawah ini untuk menyortir kurikulum pelajaran sesuai tingkatan kelas.</p>
+                Menampilkan: <span id="prayerCountBadge" class="font-bold text-emerald-700 dark:text-emerald-400">0</span> doa
+                <span id="activeFilterText" class="ml-2 font-medium text-amber-600 dark:text-amber-400"></span>
             </div>
-
-            <!-- Search Field and Cloud Indicator -->
-            <div class="flex flex-col sm:flex-row gap-4 items-center w-full lg:w-auto">
-                <div id="sync-indicator" class="hidden text-xs bg-emerald-50 border border-emerald-200 text-emerald-800 px-4 py-2.5 rounded-2xl flex items-center space-x-2">
-                    <span class="w-2.5 h-2.5 bg-emerald-500 rounded-full animate-pulse"></span>
-                    <span class="font-bold">Google Sheet Terkoneksi</span>
-                </div>
-                <!-- Search -->
-                <div class="relative w-full sm:w-80">
-                    <span class="absolute inset-y-0 left-0 flex items-center pl-4 text-luxury-gold">
-                        <i class="fa-solid fa-magnifying-glass"></i>
-                    </span>
-                    <input type="text" id="search-input" oninput="renderDashboard()" placeholder="Cari materi pembelajaran..." class="w-full pl-11 pr-4 py-3.5 bg-white border border-cream-300 rounded-2xl text-sm focus:outline-none focus:ring-2 focus:ring-luxury-gold text-luxury-charcoal shadow-sm transition-all">
-                </div>
+            
+            <!-- Quick Font Adjuster for Mobile -->
+            <div class="flex items-center gap-3 md:hidden">
+                <span class="text-xs">Ukuran Arab:</span>
+                <button onclick="changeFontSize(-2)" class="px-2 py-0.5 bg-slate-200 dark:bg-slate-800 rounded text-xs font-bold">-</button>
+                <button onclick="changeFontSize(2)" class="px-2 py-0.5 bg-slate-200 dark:bg-slate-800 rounded text-xs font-bold">+</button>
             </div>
         </div>
 
-        <!-- Pastel-Styled Class Tabs -->
-        <div class="flex items-center space-x-2 bg-cream-200/50 border border-cream-300/60 p-2 rounded-2xl w-full max-w-lg mb-12 overflow-x-auto no-scrollbar">
-            <button onclick="setFilterClass('ALL')" id="tab-ALL" class="whitespace-nowrap px-6 py-3.5 rounded-xl text-sm font-bold transition-all duration-300 bg-white text-luxury-charcoal shadow-sm border border-cream-300">
-                Semua Kelas
-            </button>
-            <button onclick="setFilterClass('X')" id="tab-X" class="whitespace-nowrap px-6 py-3.5 rounded-xl text-sm font-bold transition-all duration-300 text-luxury-stone hover:bg-white/40">
-                Kelas X
-            </button>
-            <button onclick="setFilterClass('XI')" id="tab-XI" class="whitespace-nowrap px-6 py-3.5 rounded-xl text-sm font-bold transition-all duration-300 text-luxury-stone hover:bg-white/40">
-                Kelas XI
-            </button>
-            <button onclick="setFilterClass('XII')" id="tab-XII" class="whitespace-nowrap px-6 py-3.5 rounded-xl text-sm font-bold transition-all duration-300 text-luxury-stone hover:bg-white/40">
-                Kelas XII
-            </button>
+        <!-- DOAS LIST CONTAINER -->
+        <div id="prayerCardsGrid" class="grid grid-cols-1 gap-6">
+            <!-- Cards will be dynamically rendered here -->
         </div>
 
-        <!-- Card Grid container -->
-        <div id="lessons-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-8">
-            <!-- Programmatically populated by JS -->
-        </div>
-
-        <!-- No Data State display -->
-        <div id="no-items" class="hidden text-center py-24 bg-white rounded-3xl border border-dashed border-cream-300 luxury-shadow">
-            <div class="text-luxury-gold text-7xl mb-4">
-                <i class="fa-solid fa-folder-open"></i>
+        <!-- EMPTY STATE -->
+        <div id="emptyState" class="hidden text-center py-16">
+            <div class="w-16 h-16 mx-auto mb-4 text-slate-400 dark:text-slate-600 text-5xl">
+                <i class="fa-solid fa-book-bookmark"></i>
             </div>
-            <h4 class="text-xl font-bold font-serif text-luxury-charcoal">Materi Belum Tersedia</h4>
-            <p class="text-luxury-stone text-sm max-w-md mx-auto mt-2 leading-relaxed">Materi belum dimasukkan oleh Admin, silakan masuk ke Panel Admin untuk menambahkan modul pembelajaran secara manual atau impor dari Excel.</p>
+            <h3 class="text-lg font-bold text-slate-700 dark:text-slate-300">Doa Tidak Ditemukan</h3>
+            <p class="text-sm text-slate-500 dark:text-slate-400 mt-1">Coba kata kunci pencarian lain atau pilih kategori yang berbeda.</p>
+            <button onclick="resetFilters()" class="mt-4 px-4 py-2 bg-emerald-700 text-white text-xs font-semibold rounded-lg hover:bg-emerald-800 transition">
+                Reset Filter
+            </button>
         </div>
-
     </main>
 
-    <!-- MODAL: LOGIN ADMIN (INDRA / KUDUINDRA) -->
-    <div id="login-modal" class="fixed inset-0 bg-luxury-charcoal/40 backdrop-blur-sm z-50 flex items-center justify-center hidden p-4">
-        <div class="bg-cream-50 rounded-3xl w-full max-w-md overflow-hidden shadow-2xl border border-cream-300 transform transition-all">
-            <!-- Header -->
-            <div class="bg-gradient-to-r from-[#2F4F4F] to-[#406969] px-6 py-5 text-white flex justify-between items-center border-b border-cream-200">
-                <div class="flex items-center space-x-2">
-                    <i class="fa-solid fa-shield-halved text-cream-300"></i>
-                    <h3 class="font-bold text-lg font-serif">Otorisasi Guru</h3>
-                </div>
-                <button onclick="closeLoginModal()" class="text-cream-100 hover:text-white hover:scale-110 transition-transform">
-                    <i class="fa-solid fa-xmark text-xl"></i>
-                </button>
+    <!-- DIGITAL TASBIH & COUNTER MODAL -->
+    <div id="tasbihModal" class="fixed inset-0 bg-slate-900/80 backdrop-blur-sm z-50 flex items-center justify-center p-4 hidden">
+        <div class="bg-white dark:bg-slate-800 rounded-3xl max-w-sm w-full p-6 shadow-2xl border border-emerald-600 relative text-center">
+            <button onclick="closeTasbihModal()" class="absolute top-4 right-4 text-slate-400 hover:text-slate-600 dark:hover:text-slate-200 text-xl">
+                <i class="fa-solid fa-xmark"></i>
+            </button>
+
+            <div class="inline-block p-3 rounded-full bg-emerald-100 dark:bg-emerald-950 text-emerald-700 dark:text-emerald-400 mb-3">
+                <i class="fa-solid fa-dhikr text-3xl"></i>
             </div>
-            <!-- Form -->
-            <div class="p-6 space-y-5">
-                <div id="login-error" class="hidden bg-rose-50 text-rose-700 border border-rose-200 text-xs font-semibold p-4 rounded-xl flex items-center space-x-2">
-                    <i class="fa-solid fa-circle-exclamation text-base"></i>
-                    <span>Identitas masuk (username/password) tidak valid!</span>
-                </div>
-                <div>
-                    <label class="block text-xs font-bold text-luxury-stone uppercase tracking-wider mb-2">Username Guru</label>
-                    <div class="relative">
-                        <span class="absolute inset-y-0 left-0 flex items-center pl-3 text-luxury-gold">
-                            <i class="fa-solid fa-user-tie"></i>
-                        </span>
-                        <input type="text" id="login-username" placeholder="Username" class="w-full pl-10 pr-4 py-3 bg-white border border-cream-300 rounded-xl text-sm text-luxury-charcoal focus:outline-none focus:ring-2 focus:ring-luxury-gold shadow-sm">
-                    </div>
-                </div>
-                <div>
-                    <label class="block text-xs font-bold text-luxury-stone uppercase tracking-wider mb-2">Password Sandi</label>
-                    <div class="relative">
-                        <span class="absolute inset-y-0 left-0 flex items-center pl-3 text-luxury-gold">
-                            <i class="fa-solid fa-lock"></i>
-                        </span>
-                        <input type="password" id="login-password" placeholder="Sandi" class="w-full pl-10 pr-4 py-3 bg-white border border-cream-300 rounded-xl text-sm text-luxury-charcoal focus:outline-none focus:ring-2 focus:ring-luxury-gold shadow-sm">
-                    </div>
-                </div>
-                <button onclick="attemptLogin()" class="w-full bg-gradient-to-r from-luxury-gold to-luxury-darkGold hover:brightness-110 text-white font-bold py-4 rounded-xl transition-all mt-4 flex items-center justify-center space-x-2 shadow-md">
-                    <span>Masuk Ke Panel Admin</span>
-                    <i class="fa-solid fa-arrow-right-to-bracket"></i>
-                </button>
+            <h3 class="text-lg font-bold text-slate-800 dark:text-slate-100">Counter Tasbih Manasik</h3>
+            <p class="text-xs text-slate-500 dark:text-slate-400 mb-4">Hitung Putaran Tawaf (1-7), Sa'i (1-7), atau Dzikir Wukuf</p>
+
+            <!-- Target Selection -->
+            <div class="grid grid-cols-3 gap-2 mb-4">
+                <button onclick="setTasbihTarget(7, 'Tawaf')" class="py-1.5 px-2 text-xs font-bold rounded-xl border border-emerald-600 bg-emerald-50 dark:bg-emerald-900/40 text-emerald-800 dark:text-emerald-300">Tawaf (7x)</button>
+                <button onclick="setTasbihTarget(7, 'Sa\'i')" class="py-1.5 px-2 text-xs font-bold rounded-xl border border-emerald-600 bg-emerald-50 dark:bg-emerald-900/40 text-emerald-800 dark:text-emerald-300">Sa'i (7x)</button>
+                <button onclick="setTasbihTarget(100, 'Dzikir')" class="py-1.5 px-2 text-xs font-bold rounded-xl border border-emerald-600 bg-emerald-50 dark:bg-emerald-900/40 text-emerald-800 dark:text-emerald-300">Wukuf (100x)</button>
+            </div>
+
+            <div id="tasbihModeTitle" class="text-xs font-bold text-amber-600 dark:text-amber-400 mb-1">Mode Tawaf</div>
+
+            <!-- Counter Number Display -->
+            <div class="my-4 py-6 bg-slate-100 dark:bg-slate-900 rounded-2xl border border-slate-200 dark:border-slate-700">
+                <span id="tasbihCount" class="text-6xl font-black text-emerald-700 dark:text-emerald-400 font-mono">0</span>
+                <span class="text-slate-400 font-semibold text-lg"> / <span id="tasbihMax">7</span></span>
+            </div>
+
+            <!-- Tap Button -->
+            <button onclick="incrementTasbih()" class="w-full py-4 bg-emerald-600 hover:bg-emerald-700 active:scale-95 text-white font-bold text-lg rounded-2xl shadow-lg transition duration-150 mb-3 flex items-center justify-center gap-2">
+                <i class="fa-solid fa-hand-pointer"></i> TAMBAH HITUNGAN
+            </button>
+
+            <!-- Reset Button -->
+            <div class="flex justify-between items-center text-xs text-slate-500">
+                <button onclick="resetTasbih()" class="text-rose-500 hover:underline"><i class="fa-solid fa-rotate-right mr-1"></i>Reset Hitungan</button>
+                <span id="tasbihCompletedBadge" class="hidden text-emerald-600 font-bold"><i class="fa-solid fa-circle-check mr-1"></i>Selesai!</span>
             </div>
         </div>
     </div>
 
-    <!-- FULL MODAL: ADMIN CONTROL WORKSPACE -->
-    <div id="admin-panel" class="fixed inset-0 bg-[#FAF7F2] z-50 flex flex-col hidden overflow-y-auto">
-        <!-- Top bar -->
-        <header class="bg-white border-b border-cream-300 sticky top-0 z-50 shadow-sm">
-            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-5 flex justify-between items-center">
-                <div class="flex items-center space-x-4">
-                    <span class="w-12 h-12 bg-gradient-to-tr from-[#2F4F4F] to-[#406969] text-white font-bold rounded-xl flex items-center justify-center shadow-md">
-                        <i class="fa-solid fa-user-gear text-lg"></i>
-                    </span>
-                    <div>
-                        <h2 class="text-base font-bold text-luxury-charcoal font-serif">KONSOL ADMINISTRATOR GURU</h2>
-                        <p class="text-[10px] text-luxury-darkGold font-bold uppercase tracking-wider">Modul Pengelolaan Pembelajaran (Indra, S.Pd.)</p>
-                    </div>
-                </div>
-                <div class="flex items-center space-x-3">
-                    <button onclick="logoutAdmin()" class="bg-rose-50 hover:bg-rose-100 text-rose-700 border border-rose-200 text-xs font-bold px-5 py-3 rounded-xl transition-all flex items-center space-x-2 shadow-sm">
-                        <i class="fa-solid fa-arrow-right-from-bracket"></i>
-                        <span>Tutup Panel</span>
-                    </button>
-                </div>
+    <!-- FOOTER -->
+    <footer class="bg-emerald-950 text-emerald-200 py-8 border-t border-emerald-800 mt-auto">
+        <div class="max-w-7xl mx-auto px-4 text-center space-y-3">
+            <div class="w-12 h-12 mx-auto rounded-full bg-amber-500 text-emerald-950 flex items-center justify-center text-2xl font-bold shadow-md">
+                <i class="fa-solid fa-mosque"></i>
             </div>
-        </header>
-
-        <!-- Admin Workspace Grid -->
-        <main class="max-w-7xl w-full mx-auto px-4 sm:px-6 lg:px-8 py-10 flex-grow grid grid-cols-1 lg:grid-cols-12 gap-8">
-            
-            <!-- Left inputs panel -->
-            <div class="lg:col-span-5 space-y-6">
-
-                <!-- Manual Lesson form insertion -->
-                <div class="bg-white border border-cream-300 rounded-3xl p-6 space-y-4 shadow-sm">
-                    <h3 class="text-md font-bold font-serif text-luxury-charcoal border-b border-cream-200 pb-3 flex items-center gap-2">
-                        <i class="fa-solid fa-pen-to-square text-luxury-gold"></i>
-                        <span>Input Mata Pelajaran Baru</span>
-                    </h3>
-
-                    <div class="space-y-4">
-                        <div>
-                            <label class="block text-xs font-bold text-luxury-stone mb-1.5">Nama Mata Pelajaran</label>
-                            <input type="text" id="input-title" placeholder="Contoh: Narrative Text - Folklore" class="w-full px-4 py-3 bg-cream-50 border border-cream-300 rounded-xl text-xs text-luxury-charcoal focus:outline-none focus:ring-2 focus:ring-luxury-gold shadow-inner">
-                        </div>
-
-                        <div>
-                            <label class="block text-xs font-bold text-luxury-stone mb-1.5">Link Gambar (URL)</label>
-                            <input type="text" id="input-image" placeholder="https://images.unsplash.com/..." class="w-full px-4 py-3 bg-cream-50 border border-cream-300 rounded-xl text-xs text-luxury-charcoal focus:outline-none focus:ring-2 focus:ring-luxury-gold shadow-inner">
-                        </div>
-
-                        <div>
-                            <label class="block text-xs font-bold text-luxury-stone mb-1.5">Link Media Pembelajaran</label>
-                            <input type="text" id="input-link" placeholder="https://youtube.com/..." class="w-full px-4 py-3 bg-cream-50 border border-cream-300 rounded-xl text-xs text-luxury-charcoal focus:outline-none focus:ring-2 focus:ring-luxury-gold shadow-inner">
-                        </div>
-
-                        <div>
-                            <label class="block text-xs font-bold text-luxury-stone mb-1.5">Pilih Tingkatan Kelas</label>
-                            <select id="input-class" class="w-full px-4 py-3 bg-cream-50 border border-cream-300 rounded-xl text-xs text-luxury-charcoal focus:outline-none focus:ring-2 focus:ring-luxury-gold shadow-sm font-semibold">
-                                <option value="X">Kelas X</option>
-                                <option value="XI">Kelas XI</option>
-                                <option value="XII">Kelas XII</option>
-                            </select>
-                        </div>
-
-                        <button onclick="saveManualLesson()" class="w-full bg-gradient-to-r from-luxury-gold to-luxury-darkGold hover:brightness-110 text-white font-bold py-4 rounded-xl transition-all flex items-center justify-center space-x-2 shadow-md">
-                            <i class="fa-solid fa-floppy-disk text-base"></i>
-                            <span>Simpan Materi Pembelajaran</span>
-                        </button>
-                    </div>
-                </div>
-
-                <!-- Excel Importer -->
-                <div class="bg-white border border-cream-300 rounded-3xl p-6 space-y-4 shadow-sm">
-                    <h3 class="text-md font-bold font-serif text-luxury-charcoal border-b border-cream-200 pb-3 flex items-center justify-between">
-                        <span class="flex items-center gap-2">
-                            <i class="fa-solid fa-file-excel text-emerald-700"></i>
-                            <span>Import via File Excel</span>
-                        </span>
-                        <span class="bg-sage-100 text-emerald-800 text-[10px] font-bold px-2.5 py-1 rounded-full border border-sage-200">Express</span>
-                    </h3>
-
-                    <p class="text-xs text-luxury-stone leading-relaxed">
-                        Impor banyak modul sekaligus. Unduh template formal kami di bawah ini, sesuaikan isi barisnya, lalu unggah kembali berkasnya.
-                    </p>
-
-                    <button onclick="downloadExcelTemplate()" class="w-full bg-cream-50 hover:bg-cream-100 text-luxury-charcoal border border-cream-300 text-xs font-bold py-3 px-4 rounded-xl transition-all flex items-center justify-center space-x-2 shadow-sm">
-                        <i class="fa-solid fa-file-arrow-down text-luxury-gold"></i>
-                        <span>Unduh Template Excel</span>
-                    </button>
-
-                    <div class="border-2 border-dashed border-cream-300 hover:border-luxury-gold rounded-2xl p-6 text-center cursor-pointer bg-cream-50 hover:bg-white relative transition-all" onclick="document.getElementById('excel-file-input').click()">
-                        <input type="file" id="excel-file-input" accept=".xlsx, .xls" class="hidden" onchange="handleExcelUpload(event)">
-                        <div class="text-luxury-gold text-3xl mb-2">
-                            <i class="fa-solid fa-folder-open"></i>
-                        </div>
-                        <span class="block text-xs font-bold text-luxury-charcoal">Klik / Seret File Excel di Sini</span>
-                        <span class="block text-[10px] text-luxury-stone mt-1">Mendukung file ekstensi .xlsx dan .xls</span>
-                    </div>
-                </div>
-
-            </div>
-
-            <!-- Right list panel -->
-            <div class="lg:col-span-7 bg-white border border-cream-300 rounded-3xl p-6 flex flex-col shadow-sm">
-                <div class="flex justify-between items-center border-b border-cream-200 pb-4 mb-5">
-                    <h3 class="text-md font-bold font-serif text-luxury-charcoal flex items-center gap-2">
-                        <i class="fa-solid fa-bars-progress text-luxury-gold"></i>
-                        <span>Manajemen Modul Pembelajaran</span>
-                    </h3>
-                    <span id="admin-counter" class="bg-cream-100 border border-cream-200 text-luxury-charcoal text-xs font-bold px-4 py-1.5 rounded-full">
-                        Total: 0 Materi
-                    </span>
-                </div>
-
-                <!-- Lessons management table -->
-                <div class="flex-grow overflow-x-auto">
-                    <table class="w-full text-left border-collapse">
-                        <thead>
-                            <tr class="bg-cream-50 text-luxury-darkGold text-[10px] uppercase font-bold tracking-wider border-b border-cream-200">
-                                <th class="py-4 px-4">Deskripsi Pembelajaran</th>
-                                <th class="py-4 px-4 text-center">Kelas</th>
-                                <th class="py-4 px-4 text-right">Aksi</th>
-                            </tr>
-                        </thead>
-                        <tbody id="admin-table-body" class="text-xs">
-                            <!-- Populated in JS -->
-                        </tbody>
-                    </table>
-
-                    <div id="admin-no-data" class="hidden text-center py-16 text-luxury-stone">
-                        <i class="fa-solid fa-database text-4xl mb-2 text-cream-300"></i>
-                        <p class="text-xs font-semibold">Belum terdapat modul. Silakan input atau impor file Excel Anda!</p>
-                    </div>
-                </div>
-            </div>
-
-        </main>
-    </div>
-
-    <!-- HIGH-CLASS LUXURY FOOTER -->
-    <footer class="bg-cream-100 border-t border-cream-200 mt-auto py-12" id="footer-kontak">
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-            <div class="grid grid-cols-1 md:grid-cols-12 gap-8 items-center border-b border-cream-200 pb-8 mb-8">
-                
-                <!-- Information -->
-                <div class="md:col-span-5 space-y-4 text-center md:text-left">
-                    <div class="flex items-center justify-center md:justify-start space-x-3">
-                        <span class="w-10 h-10 rounded-xl bg-gradient-to-tr from-luxury-gold to-luxury-darkGold text-white font-bold flex items-center justify-center shadow-md">MA</span>
-                        <span class="font-bold text-luxury-charcoal text-lg font-serif tracking-wide">MA ISLAMIC CENTRE CIREBON</span>
-                    </div>
-                    <p class="text-xs text-luxury-stone leading-relaxed max-w-sm mx-auto md:mx-0">
-                        Kabupaten Cirebon, Jawa Barat. Menyelenggarakan pendidikan modern berbasis akhlak mulia dan kompetensi global di era digital.
-                    </p>
-                </div>
-
-                <!-- Integrated official interactive links (WA & YouTube in Footer) -->
-                <div class="md:col-span-7 flex flex-col sm:flex-row items-center justify-center md:justify-end gap-4">
-                    <!-- YouTube link -->
-                    <a href="https:/www.youtube.com/@indrafresh5234" target="_blank" class="w-full sm:w-auto bg-rose-50 hover:bg-rose-100 border border-rose-200 text-rose-800 text-xs font-bold py-4 px-6 rounded-2xl flex items-center justify-center space-x-3 transition-all shadow-sm">
-                        <i class="fa-brands fa-youtube text-lg text-rose-600"></i>
-                        <span>Official YouTube Channel</span>
-                    </a>
-                    
-                    <!-- WhatsApp Link -->
-                    <a href="https://wa.me/628989891284?text=Assalamualaikum%20Pak%20Indra%20saya%20ingin%20bertanya%20tentang%20materi%20Bahasa%20Inggris" target="_blank" class="w-full sm:w-auto bg-emerald-50 hover:bg-emerald-100 border border-emerald-200 text-emerald-800 text-xs font-bold py-4 px-6 rounded-2xl flex items-center justify-center space-x-3 transition-all shadow-sm">
-                        <i class="fa-brands fa-whatsapp text-lg text-emerald-600"></i>
-                        <span>Hubungi Pak Indra via WhatsApp</span>
-                    </a>
-                </div>
-
-            </div>
-
-            <!-- Copyright area -->
-            <div class="flex flex-col sm:flex-row items-center justify-between text-luxury-stone text-xs gap-4 text-center">
-                <p>&copy; 2026 MA Islamic Centre Kab. Cirebon. All rights reserved.</p>
-                <p>Designed for Professional Educators &bull; English Specialist: Indra, S.Pd.</p>
-            </div>
+            <h2 class="text-base font-bold text-white tracking-wide">KBIHU ISLAMIC CENTRE KABUPATEN CIREBON</h2>
+            <p class="text-xs text-emerald-300 max-w-md mx-auto">
+                Panduan Doa & Dzikir Resmi Manasik Haji & Umrah Lengkap Sesuai Kitab BUKU 48 AYAH.
+            </p>
+            <p class="text-[11px] text-emerald-400/60 pt-2 border-t border-emerald-900">
+                &copy; KBIHU Islamic Centre Cirebon. Aplikasi Manasik Web Digital.
+            </p>
         </div>
     </footer>
 
-    <!-- LOGICAL ENGINE JAVASCRIPT -->
     <script>
-        // =========================================================================
-        // JEMBATAN KONEKSI GOOGLE APPS SCRIPT (SINKRONISASI SHEET OTOMATIS)
-        // =========================================================================
-        // SALIN DAN TEMPELKAN TAUTAN /exec ANDA DI SINI UNTUK KONEKSI PERMANEN:
-        const APPS_SCRIPT_URL = "https://script.google.com/macros/s/AKfycbwHPkaSnW8K8w_VmPMmJIBcZRbdYbHeK6JWYkchl_k8HXQ81rrrPdjuwjHd0N_jMeSx/exec";
-        // =========================================================================
+        const PRAYER_DATABASE = [
+            // CHAPTER I: PERJALANAN KEBERANGKATAN
+            {
+                id: "p1_1",
+                page: 1,
+                chapter: "I. DO'A DALAM PERJALANAN KEBERANGKATAN",
+                category: "Perjalanan",
+                title: "A. Do'a Shalat Sunnah Sebelum Berpergian",
+                arabic: "اللَّهُمَّ إِلَيْكَ تَوَجَّهْتُ وَبِكَ اعْتَصَمْتُ اللَّهُمَّ اكْفِنِي مَا أَهَمَّنِي وَمَا لَا أَهْتَمُ لَهُ اللَّهُمَّ زَدْنِي التَّقْوَى وَاغْفِرْ لِي ذَنْبِي",
+                notes: "Dibaca setelah melaksanakan shalat sunnah safar sebelum meninggalkan rumah."
+            },
+            {
+                id: "p1_2",
+                page: 1,
+                chapter: "I. DO'A DALAM PERJALANAN KEBERANGKATAN",
+                category: "Perjalanan",
+                title: "B. Do'a Keluar Rumah",
+                arabic: "الْحَمْدُ لِلَّهِ الَّذِي هَدَانِي بِالْإِسْلَامِ وَأَرْشَدَنِي إِلَى أَدَاءِ مَنَاسِكِي حَاجًّا بَيْتِهِ وَمُعْتَمِرًا بِمَشَاعِرِهِ\nاللَّهُمَّ صَلِّ عَلَى النَّبِيِّ الْأُمِّيِّ وَعَلَى آلِهِ وَصَحْبِهِ أَجْمَعِينَ\nبِسْمِ اللَّهِ آمَنْتُ بِاللَّهِ\nبِسْمِ اللَّهِ تَوَجَّهْتُ لِلَّهِ\nبِسْمِ اللَّهِ اعْتَصَمْتُ بِاللَّهِ\nبِسْمِ اللهِ تَوَكَّلْتُ عَلَى اللَّهِ لَا حَوْلَ وَلَا قُوَّةَ إِلَّا بِاللَّهِ الْعَلِيِّ الْعَظِيمِ",
+                notes: "Dibaca saat melangkahkan kaki keluar dari pintu rumah."
+            },
+            {
+                id: "p2_1",
+                page: 2,
+                chapter: "I. DO'A DALAM PERJALANAN KEBERANGKATAN",
+                category: "Perjalanan",
+                title: "C. Do'a Setelah Duduk Di Dalam Kendaraan",
+                arabic: "بِسْمِ اللهِ مَجْرَاهَا وَمُرْسَاهَا إِنَّ رَبِّي لَغَفُورٌ رَحِيمٌ وَمَا قَدَرُوا اللهَ حَقَّ قَدْرِهِ وَالْأَرْضُ جَمِيعًا قَبْضَتُهُ يَوْمَ الْقِيَامَةِ وَالسَّمَاوَاتُ مَطْوِيَّاتٌ بِيَمِينِهِ سُبْحَانَهُ وَتَعَالَى عَمَّا يُشْرِكُونَ.",
+                notes: "Dibaca setelah duduk mantap di dalam bus/pesawat/kendaraan."
+            },
+            {
+                id: "p2_2",
+                page: 2,
+                chapter: "I. DO'A DALAM PERJALANAN KEBERANGKATAN",
+                category: "Perjalanan",
+                title: "D. Do'a Sewaktu Kendaraan Mulai Bergerak",
+                arabic: "بِسْمِ اللهِ اللهُ أَكْبَرُ اللهُ أَكْبَرُ اللهُ أَكْبَرُ\nسُبْحَانَ الَّذِي سَخَّرَ لَنَا هَذَا وَمَا كُنَّا لَهُ مُقْرِنِينَ وَإِنَّا إِلَى رَبِّنَا لَمُنْقَلِبُونَ\nاللَّهُمَّ إِنَّا نَسْأَلُكَ فِي سَفَرِنَا هَذَا الْبِرَّ وَالتَّقْوَى وَمِنَ الْعَمَلِ مَا تَرْضَى اللَّهُمَّ هَوِّنْ عَلَيْنَا سَفَرَنَا هَذَا وَاطْوِ عَنَّا بُعْدَهُ\nاللَّهُمَّ أَنْتَ الصَّاحِبُ فِي السَّفَرِ وَالْخَلِيفَةُ فِي الْأَهْلِ اللَّهُمَّ إِنِّي أَعُوذُ بِكَ مِنْ وَعْثَاءِ السَّفَرِ وَكَآبَةِ الْمَنْظَرِ وَسُوءِ الْمُنْقَلَبِ فِي الْمَالِ وَالْأَهْلِ وَالْوَلَدِ.",
+                notes: "Halaman 2-3. Dibaca saat kendaraan mulai melaju jalan."
+            },
+            {
+                id: "p3_1",
+                page: 3,
+                chapter: "I. DO'A DALAM PERJALANAN KEBERANGKATAN",
+                category: "Perjalanan",
+                title: "E. Do'a Ketika Tiba Di Tempat Tujuan",
+                arabic: "اللَّهُمَّ إِنِّي أَسْأَلُكَ خَيْرَهَا وَخَيْرَ أَهْلِهَا وَخَيْرَ مَا فِيهَا وَأَعُوذُ بِكَ مِنْ شَرِّهَا وَشَرِّ أَهْلِهَا وَشَرِّ مَا فِيهَا.",
+                notes: "Dibaca saat menginjakkan kaki di bandara/kota tujuan."
+            },
+            {
+                id: "p3_2",
+                page: 3,
+                chapter: "I. DO'A DALAM PERJALANAN KEBERANGKATAN",
+                category: "Niat & Ihram",
+                title: "F. Niat Umrah Dan Haji - 1) Niat Umrah",
+                arabic: "لَبَّيْكَ اللَّهُمَّ عُمْرَةً\n\nAtau lafaz lebih lengkap:\nنَوَيْتُ الْعُمْرَةَ وَأَحْرَمْتُ بِهَا لِلَّهِ تَعَالَى",
+                notes: "Dibaca saat berihram di Miqat untuk Umrah."
+            },
+            {
+                id: "p3_3",
+                page: 3,
+                chapter: "I. DO'A DALAM PERJALANAN KEBERANGKATAN",
+                category: "Niat & Ihram",
+                title: "F. Niat Umrah Dan Haji - 2) Niat Haji",
+                arabic: "لَبَّيْكَ اللَّهُمَّ حَجًّا\n\nAtau lafaz lebih lengkap:\nنَوَيْتُ الْحَجَّ وَأَحْرَمْتُ بِهِ لِلَّهِ تَعَالَى",
+                notes: "Dibaca saat niat haji di Miqat."
+            },
+            {
+                id: "p4_1",
+                page: 4,
+                chapter: "I. DO'A DALAM PERJALANAN KEBERANGKATAN",
+                category: "Niat & Ihram",
+                title: "F. Niat Umrah Dan Haji - 3) Niat Haji Qiran",
+                arabic: "لَبَّيْكَ اللَّهُمَّ حَجًّا وَ عُمْرَةً\nنَوَيْتُ الْحَجَّ وَالْعُمْرَةَ وَأَحْرَمْتُ بِهِمَا لِلَّهِ تَعَالَى",
+                notes: "Bagi yang melaksanakan haji qiran bersamaan dengan umrah."
+            },
+            {
+                id: "p4_2",
+                page: 4,
+                chapter: "I. DO'A DALAM PERJALANAN KEBERANGKATAN",
+                category: "Niat & Ihram",
+                title: "F. Niat Umrah Dan Haji - 4) Do'a Setelah Selesai Berihram",
+                arabic: "اللَّهُمَّ أُحَرِّمُ شَعْرِي وَبَشَرِي وَجَسَدِي وَجَمِيعَ جَوَارِحِي مِنْ كُلِّ شَيْءٍ حَرَّمْتَهُ عَلَى الْمُحْرِمِ أَبْتَغِي بِذَلِكَ وَجْهَكَ الْكَرِيمَ يَا رَبَّ الْعَالَمِينَ.",
+                notes: "Dibaca usai berniat ihram dan mengenakan pakaian ihram."
+            },
+            {
+                id: "p4_3",
+                page: 4,
+                chapter: "I. DO'A DALAM PERJALANAN KEBERANGKATAN",
+                category: "Talbiyah",
+                title: "G. Bacaan Talbiyah, Shalawat Dan Do'a - 1) Bacaan Talbiyah",
+                arabic: "لَبَّيْكَ اللَّهُمَّ لَبَّيْكَ\nلَبَّيْكَ لَا شَرِيكَ لَكَ لَبَّيْكَ\nإِنَّ الْحَمْدَ وَالنِّعْمَةَ لَكَ وَالْمُلْكَ\nلَا شَرِيكَ لَكَ.",
+                notes: "Dikumandangkan terus menerus selama berpakaian ihram sampai memulai Tawaf."
+            },
+            {
+                id: "p5_1",
+                page: 5,
+                chapter: "I. DO'A DALAM PERJALANAN KEBERANGKATAN",
+                category: "Talbiyah",
+                title: "G. Bacaan Talbiyah - 2) Shalawat & 3) Doa Sesudah Shalawat",
+                arabic: "2) Bacaan Shalawat:\nاللَّهُمَّ صَلِّ وَسَلِّمْ عَلَى سَيِّدِنَا مُحَمَّدٍ وَعَلَى آلِ سَيِّدِنَا مُحَمَّدٍ\n\n3) Bacaan Sesudah Shalawat:\nاللَّهُمَّ إِنَّا نَسْأَلُكَ رِضَاكَ وَالْجَنَّةَ وَنَعُوذُ بِكَ مِنْ سَخَطِكَ وَالنَّارِ\nرَبَّنَا آتِنَا فِي الدُّنْيَا حَسَنَةً وَفِي الْآخِرَةِ حَسَنَةً وَقِنَا عَذَابَ النَّارِ",
+                notes: "Dibaca menyertai kalimah talbiyah."
+            },
+            {
+                id: "p5_2",
+                page: 5,
+                chapter: "I. DO'A DALAM PERJALANAN KEBERANGKATAN",
+                category: "Perjalanan",
+                title: "H. Do'a Memasuki Kota Makkah",
+                arabic: "اللَّهُمَّ هَذَا حَرَمُكَ وَأَمْنُكَ فَحَرِّمْ لَحْمِي وَدَمِي وَشَعْرِي وَبَشَرِي عَلَى النَّارِ وَآمِنِّي مِنْ عَذَابِكَ يَوْمَ تَبْعَثُ عِبَادَكَ وَاجْعَلْنِي مِنْ أَوْلِيَائِكَ وَأَهْلِ طَاعَتِكَ.",
+                notes: "Dibaca saat mulai memasuki kawasan tanah haram Makkah Al-Mukarramah."
+            },
+            {
+                id: "p5_3",
+                page: 5,
+                chapter: "I. DO'A DALAM PERJALANAN KEBERANGKATAN",
+                category: "Perjalanan",
+                title: "I. Do'a Masuk Masjidil Haram",
+                arabic: "اللَّهُمَّ أَنْتَ السَّلَامُ وَمِنْكَ السَّلَامُ وَإِلَيْكَ يَعُودُ السَّلَامُ فَحَيِّنَا رَبَّنَا بِالسَّلَامِ وَأَدْخِلْنَا الْجَنَّةَ دَارَ السَّلَامِ تَبَارَكْتَ رَبَّنَا وَتَعَالَيْتَ يَا ذَا الْجَلَالِ وَالْإِكْرَامِ.\nاللَّهُمَّ افْتَحْ لِي أَبْوَابَ رَحْمَتِكَ.\nبِسْمِ اللهِ وَالْحَمْدُ لِلَّهِ وَالصَّلَاةُ وَالسَّلَامُ عَلَى رَسُولِ اللهِ.",
+                notes: "Halaman 5-6. Dibaca saat melangkah masuk pintu Masjidil Haram."
+            },
+            {
+                id: "p6_1",
+                page: 6,
+                chapter: "I. DO'A DALAM PERJALANAN KEBERANGKATAN",
+                category: "Perjalanan",
+                title: "J. Do'a Ketika Melihat Ka'bah",
+                arabic: "اللَّهُمَّ زِدْ هَذَا الْبَيْتَ تَشْرِيفًا وَتَعْظِيمًا وَتَكْرِيمًا وَمَهَابَةً. وَزِدْ مَنْ شَرَّفَهُ وَعَظَّمَهُ وَكَرَّمَهُ مِمَّنْ حَجَّهُ أَوِ اعْتَمَرَهُ تَشْرِيفًا وَتَعْظِيمًا وَتَكْرِيمًا وَبِرًّا.",
+                notes: "Dibaca pertama kali tatkala mata memandang Ka'bah Suci."
+            },
+            {
+                id: "p6_2",
+                page: 6,
+                chapter: "I. DO'A DALAM PERJALANAN KEBERANGKATAN",
+                category: "Perjalanan",
+                title: "K. Do'a Ketika Melintasi Maqam Ibrahim",
+                arabic: "رَبِّ أَدْخِلْنِي مُدْخَلَ صِدْقٍ وَأَخْرِجْنِي مُخْرَجَ صِدْقٍ وَاجْعَلْ لِي مِنْ لَدُنْكَ سُلْطَانًا نَصِيرًا. وَقُلْ جَاءَ الْحَقُّ وَزَهَقَ الْبَاطِلُ إِنَّ الْبَاطِلَ كَانَ زَهُوقًا.",
+                notes: "Dibaca saat berjalan melintasi Maqam Ibrahim."
+            },
 
-        let lessons = [];
-        let currentFilterClass = "ALL";
-        let defaultImagePlaceholder = "https://images.unsplash.com/photo-1456513080510-7bf3a84b82f8?q=80&w=600&auto=format&fit=crop";
+            // CHAPTER II: DO'A TAWAF
+            {
+                id: "p7_1",
+                page: 7,
+                chapter: "II. DO'A TAWAF",
+                category: "Tawaf",
+                title: "Panduan Awal Putaran Tawaf & Istilam",
+                arabic: "بِسْمِ اللَّهِ وَاللَّهُ أَكْبَرُ",
+                notes: "Pada setiap awal putaran (1 s/d 7) menghadap Hajar Aswad sambil mengangkat tangan kanan dan mengecupnya."
+            },
+            {
+                id: "p7_2",
+                page: 7,
+                chapter: "II. DO'A TAWAF",
+                category: "Tawaf",
+                title: "A. Do'a Tawaf - Putaran Ke-1",
+                arabic: "سُبْحَانَ اللَّهِ وَالْحَمْدُ لِلَّهِ وَلَا إِلَهَ إِلَّا اللَّهُ وَاللَّهُ أَكْبَرُ وَلَا حَوْلَ وَلَا قُوَّةَ إِلَّا بِاللَّهِ الْعَلِيِّ الْعَظِيمِ. وَالصَّلَاةُ وَالسَّلَامُ عَلَى رَسُولِ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ.\nاللَّهُمَّ إِيمَانًا بِكَ وَتَصْدِيقًا بِكِتَابِكَ وَوَفَاءً بِعَهْدِكَ وَاتَّبَاعًا لِسُنَّةِ نَبِيِّكَ مُحَمَّدٍ. اللَّهُمَّ إِنِّي أَسْأَلُكَ الْعَفْوَ وَالْعَافِيَةَ وَالْمُعَافَاةَ الدَّائِمَةَ فِي الدِّينِ وَالدُّنْيَا وَالْآخِرَةِ وَالْفَوْزَ بِالْجَنَّةِ وَالنَّجَاةَ مِنَ النَّارِ.",
+                notes: "Dibaca mulai dari Hajar Aswad sampai Rukun Yamani."
+            },
+            {
+                id: "p8_1",
+                page: 8,
+                chapter: "II. DO'A TAWAF",
+                category: "Tawaf",
+                title: "Do'a Di Antara Rukun Yamani Dan Hajar Aswad",
+                arabic: "بِسْمِ اللَّهِ وَاللَّهُ أَكْبَرُ\n\nرَبَّنَا آتِنَا فِي الدُّنْيَا حَسَنَةً وَفِي الْآخِرَةِ حَسَنَةً وَقِنَا عَذَابَ النَّارِ.\nوَأَدْخِلْنَا الْجَنَّةَ مَعَ الْأَبْرَارِ يَا عَزِيزُ يَا غَفَّارُ يَا رَبَّ الْعَالَمِينَ.",
+                notes: "Dibaca di setiap putaran antara Rukun Yamani & Hajar Aswad."
+            },
+            {
+                id: "p9_1",
+                page: 9,
+                chapter: "II. DO'A TAWAF",
+                category: "Tawaf",
+                title: "A. Do'a Tawaf - Putaran Ke-2",
+                arabic: "اللَّهُمَّ إِنَّ هَذَا الْبَيْتَ بَيْتُكَ وَالْحَرَمَ حَرَمُكَ وَالْأَمْنَ أَمْنُكَ وَالْعَبْدَ عَبْدُكَ وَأَنَا عَبْدُكَ وَابْنُ عَبْدِكَ وَهَذَا مَقَامُ الْعَائِذِ بِكَ مِنَ النَّارِ فَحَرِّمْ لُحُومَنَا وَبَشَارَتَنَا عَلَى النَّارِ.\nاللَّهُمَّ حَبِّبْ إِلَيْنَا الْإِيمَانَ وَزَيِّنْهُ فِي قُلُوبِنَا وَكَرِّهْ إِلَيْنَا الْكُفْرَ وَالْفُسُوقَ وَالْعِصْيَانَ وَاجْعَلْنَا مِنَ الرَّاشِدِينَ.\nاللَّهُمَّ قِنِي عَذَابَكَ يَوْمَ تَبْعَثُ عِبَادَكَ.\nاللَّهُمَّ ارْزُقْنِي الْجَنَّةَ بِغَيْرِ حِسَابٍ.",
+                notes: "Putaran ke-2 dari Hajar Aswad sampai Rukun Yamani."
+            },
+            {
+                id: "p10_1",
+                page: 10,
+                chapter: "II. DO'A TAWAF",
+                category: "Tawaf",
+                title: "A. Do'a Tawaf - Putaran Ke-3",
+                arabic: "اللَّهُمَّ إِنِّي أَعُوذُ بِكَ مِنَ الشَّكِّ وَالشِّرْكِ وَالشِّقَاقِ وَالنِّفَاقِ وَسُوءِ الْأَخْلَاقِ وَسُوءِ الْمَنْظَرِ وَالْمُنْقَلَبِ فِي الْمَالِ وَالْأَهْلِ وَالْوَلَدِ.\nاللَّهُمَّ إِنِّي أَسْأَلُكَ رِضَاكَ وَالْجَنَّةَ وَأَعُوذُ بِكَ مِنْ سَخَطِكَ وَالنَّارِ.\nاللَّهُمَّ إِنِّي أَعُوذُ بِكَ مِنْ فِتْنَةِ الْقَبْرِ وَ أَعُوذُ بِكَ مِنْ فِتْنَةِ الْمَحْيَا وَالْمَمَاتِ.",
+                notes: "Putaran ke-3 dari Hajar Aswad sampai Rukun Yamani."
+            },
+            {
+                id: "p11_1",
+                page: 11,
+                chapter: "II. DO'A TAWAF",
+                category: "Tawaf",
+                title: "A. Do'a Tawaf - Putaran Ke-4",
+                arabic: "اللَّهُمَّ اجْعَلْهُ حَجًّا مَبْرُورًا وَسَعْيًا مَشْكُورًا وَذَنْبًا مَغْفُورًا وَعَمَلًا صَالِحًا مَقْبُولًا وَتِجَارَةً لَنْ تَبُورَ.\nيَا عَالِمَ مَا فِي الصُّدُورِ أَخْرِجْنِي يَا اللَّهُ مِنَ الظُّلُمَاتِ إِلَى النُّورِ اللَّهُمَّ إِنِّي أَسْأَلُكَ مُوجِبَاتِ رَحْمَتِكَ وَعَزَائِمَ مَغْفِرَتِكَ وَالسَّلَامَةَ مِنْ كُلِّ إِثْمٍ وَالْغَنِيمَةَ مِنْ كُلِّ بِرٍّ وَالْفَوْزَ بِالْجَنَّةِ وَالنَّجَاةَ مِنَ النَّارِ رَبِّ قَنِّعْنِي بِمَا رَزَقْتَنِي وَبَارِكْ لِي فِيمَا أَعْطَيْتَنِي وَاخْلُفْ عَلَيَّ كُلَّ غَائِبَةٍ لِي بِخَيْرٍ.",
+                notes: "Putaran ke-4 dari Hajar Aswad sampai Rukun Yamani."
+            },
+            {
+                id: "p12_1",
+                page: 12,
+                chapter: "II. DO'A TAWAF",
+                category: "Tawaf",
+                title: "A. Do'a Tawaf - Putaran Ke-5",
+                arabic: "اللَّهُمَّ أَظِلَّنِي تَحْتَ ظِلِّ عَرْشِكَ يَوْمَ لَا ظِلَّ إِلَّا ظِلُّكَ وَلَا بَاقِيَ إِلَّا وَجْهُكَ وَأَسْقِنِي مِنْ حَوْضِ نَبِيِّكَ مُحَمَّدٍ ﷺ شُرْبَةً هَنِيئَةً مَرِيئَةً لَا أَظْمَأُ بَعْدَهَا أَبَدًا.\nاللَّهُمَّ إِنِّي أَسْأَلُكَ مِنْ خَيْرِ مَا سَأَلَكَ مِنْهُ نَبِيُّكَ مُحَمَّدٌ ﷺ وَأَعُوذُ بِكَ مِنْ شَرِّ مَا اسْتَعَاذَكَ مِنْهُ نَبِيُّكَ مُحَمَّدٌ ﷺ\nاللَّهُمَّ إِنِّي أَسْأَلُكَ الْجَنَّةَ وَنَعِيمَهَا وَمَا يُقَرِّبُنِي إِلَيْهَا مِنْ قَوْلٍ أَوْ فِعْلٍ أَوْ عَمَلٍ وَأَعُوذُ بِكَ مِنَ النَّارِ وَمَا يُقَرِّبُنِي إِلَيْهَا مِنْ قَوْلٍ أَوْ فِعْلٍ أَوْ عَمَلٍ.",
+                notes: "Putaran ke-5 dari Hajar Aswad sampai Rukun Yamani."
+            },
+            {
+                id: "p13_1",
+                page: 13,
+                chapter: "II. DO'A TAWAF",
+                category: "Tawaf",
+                title: "A. Do'a Tawaf - Putaran Ke-6",
+                arabic: "اللَّهُمَّ إِنَّ لَكَ عَلَيَّ حُقُوقًا كَثِيرَةً فِيمَا بَيْنِي وَبَيْنَكَ وَحُقُوقًا كَثِيرَةً فِيمَا بَيْنِي وَبَيْنَ خَلْقِكَ اللَّهُمَّ مَا كَانَ لَكَ مِنْهَا فَاغْفِرْهُ لِي وَمَا كَانَ لِخَلْقِكَ فَتَحَمَّلْهُ عَنِّي وَأَغْنِنِي بِحَلَالِكَ عَنْ حَرَامِكَ وَبِطَاعَتِكَ عَنْ مَعْصِيَتِكَ وَبِفَضْلِكَ عَمَّنْ سِوَاكَ يَا وَاسِعَ الْمَغْفِرَةِ.\nاللَّهُمَّ إِنَّ بَيْتَكَ عَظِيمٌ وَوَجْهَكَ كَرِيمٌ وَأَنْتَ يَا اللَّهُ حَلِيمٌ كَرِيمٌ عَظِيمٌ تُحِبُّ الْعَفْوَ فَاعْفُ عَنِّي.",
+                notes: "Putaran ke-6 dari Hajar Aswad sampai Rukun Yamani."
+            },
+            {
+                id: "p14_1",
+                page: 14,
+                chapter: "II. DO'A TAWAF",
+                category: "Tawaf",
+                title: "A. Do'a Tawaf - Putaran Ke-7",
+                arabic: "اللَّهُمَّ إِنِّي أَسْأَلُكَ إِيمَانًا كَامِلًا وَيَقِينًا صَادِقًا وَرِزْقًا وَاسِعًا وَقَلْبًا خَاشِعًا وَلِسَانًا ذَاكِرًا وَحَلَالًا طَيِّبًا وَتَوْبَةً نَصُوحًا وَتَوْبَةً قَبْلَ الْمَوْتِ وَرَاحَةً عِنْدَ الْمَوْتِ وَمَغْفِرَةً وَرَحْمَةً بَعْدَ الْمَوْتِ وَالْعَفْوَ عِنْدَ الْحِسَابِ وَالْفَوْزَ بِالْجَنَّةِ وَالنَّجَاةَ مِنَ النَّارِ بِرَحْمَتِكَ يَا عَزِيزُ يَا غَفَّارُ رَبِّ زِدْنِي عِلْمًا وَأَلْحِقْنِي بِالصَّالِحِينَ.",
+                notes: "Putaran ke-7 (terakhir) Tawaf."
+            },
+            {
+                id: "p15_1",
+                page: 15,
+                chapter: "II. DO'A TAWAF",
+                category: "Tawaf",
+                title: "B. Do'a Sesudah Tawaf (Di Multazam)",
+                arabic: "اللَّهُمَّ يَا رَبَّ الْبَيْتِ الْعَتِيقِ أَعْتِقْ رِقَابَنَا وَرِقَابَ آبَائِنَا وَأُمَّهَاتِنَا وَإِخْوَانِنَا وَأَوْلَادِنَا مِنَ النَّارِ يَا ذَا الْجُودِ وَالْكَرَمِ وَالْفَضْلِ وَالْمَنِّ وَالْعَطَاءِ وَالْإِحْسَانِ.\nاللَّهُمَّ أَحْسِنْ عَاقِبَتَنَا فِي الْأُمُورِ كُلِّهَا وَأَجِرْنَا مِنْ خِزْيِ الدُّنْيَا وَعَذَابِ الْآخِرَةِ.\nاللَّهُمَّ إِنِّي عَبْدُكَ وَابْنُ عَبْدِكَ وَاقِفٌ تَحْتَ بَابِكَ مُلْتَزِمٌ بِأَعْتَابِكَ مُتَذَلِّلٌ بَيْنَ يَدَيْكَ أَرْجُو رَحْمَتَكَ وَأَخْشَى عَذَابَكَ يَا قَدِيمَ الْإِحْسَانِ.\nاللَّهُمَّ إِنِّي أَسْأَلُكَ أَنْ تَرْفَعَ ذِكْرِي وَتَضَعَ وِزْرِي وَتُصْلِحَ أَمْرِي وَتُطَهِّرَ قَلْبِي وَتُنَوِّرَ لِي فِي قَبْرِي وَتَغْفِرَ لِي ذَنْبِي وَأَسْأَلُكَ الدَّرَجَاتِ الْعُلَى مِنَ الْجَنَّةِ.",
+                notes: "Halaman 15-16. Dibaca berhadapan dengan Multazam usai putaran ke-7."
+            },
+            {
+                id: "p16_1",
+                page: 16,
+                chapter: "II. DO'A TAWAF",
+                category: "Tawaf",
+                title: "C. Doa Setelah Shalat Di Belakang Makam Ibrahim",
+                arabic: "اللَّهُمَّ إِنَّكَ تَعْلَمُ سِرِّي وَعَلَانِيَتِي فَاقْبَلْ مَعْذِرَتِي وَتَعْلَمُ حَاجَتِي فَأَعْطِنِي سُؤْلِي وَتَعْلَمُ مَا فِي نَفْسِي فَاغْفِرْ لِي ذُنُوبِي\nاللَّهُمَّ إِنِّي أَسْأَلُكَ إِيمَانًا دَائِمًا يُبَاشِرُ قَلْبِي وَيَقِينًا صَادِقًا حَتَّى أَعْلَمَ أَنَّهُ لَا يُصِيبُنِي إِلَّا مَا كَتَبْتَ لِي وَرَضِّنِي بِمَا قَسَمْتَهُ لِي يَا أَرْحَمَ الرَّاحِمِينَ. أَنْتَ وَلِيِّي فِي الدُّنْيَا وَالْآخِرَةِ تَوَفَّنِي مُسْلِمًا وَأَلْحِقْنِي بِالصَّالِحِينَ.\nاللَّهُمَّ لَا تَدَعْ لَنَا فِي مَقَامِنَا هَذَا ذَنْبًا إِلَّا غَفَرْتَهُ وَلَا هَمًّا إِلَّا فَرَّجْتَهُ وَلَا حَاجَةً إِلَّا قَضَيْتَهَا وَيَسَّرْتَهَا وَيَسِّرْ أُمُورَنَا وَاشْرَحْ صُدُورَنَا وَنَوِّرْ قُلُوبَنَا وَاخْتِمْ بِالصَّالِحَاتِ أَعْمَالَنَا اللَّهُمَّ تَوَفَّنَا مُسْلِمِينَ وَأَحْيِنَا مُسْلِمِينَ وَأَلْحِقْنَا بِالصَّالِحِينَ غَيْرَ خَزَايَا وَلَا مَفْتُونِينَ.",
+                notes: "Halaman 16-17. Dibaca usai melaksanakan Shalat Sunnah Tawaf 2 Rakaat."
+            },
+            {
+                id: "p17_1",
+                page: 17,
+                chapter: "II. DO'A TAWAF",
+                category: "Tawaf",
+                title: "D. Do'a Waktu Minum Air Zamzam",
+                arabic: "اللَّهُمَّ إِنِّي أَسْأَلُكَ عِلْمًا نَافِعًا وَرِزْقًا وَاسِعًا وَشِفَاءً مِنْ كُلِّ دَاءٍ وَسَقَمٍ بِرَحْمَتِكَ يَا أَرْحَمَ الرَّاحِمِينَ.",
+                notes: "Dibaca sebelum meminum air zamzam."
+            },
+            {
+                id: "p17_2",
+                page: 17,
+                chapter: "II. DO'A TAWAF",
+                category: "Tawaf",
+                title: "E. Do'a Sesudah Shalat Sunnat Mutlak Di Hijir Ismail",
+                arabic: "اللَّهُمَّ أَنْتَ رَبِّي لَا إِلَهَ إِلَّا أَنْتَ خَلَقْتَنِي وَأَنَا عَبْدُكَ وَأَنَا عَلَى عَهْدِكَ وَوَعْدِكَ مَا اسْتَطَعْتُ أَعُوذُ بِكَ مِنْ شَرِّ مَا صَنَعْتُ أَبُوءُ لَكَ بِنِعْمَتِكَ عَلَيَّ وَأَبُوءُ بِذَنْبِي فَاغْفِرْ لِي فَإِنَّهُ لَا يَغْفِرُ الذُّنُوبَ إِلَّا أَنْتَ.\nاللَّهُمَّ إِنِّي أَسْأَلُكَ مِنْ خَيْرِ مَا سَأَلَكَ بِهِ عِبَادُكَ الصَّالِحُونَ وَأَعُوذُ بِكَ مِنْ شَرِّ مَا اسْتَعَاذَكَ مِنْهُ عِبَادُكَ الصَّالِحُونَ.",
+                notes: "Dibaca setelah shalat sunnah di dalam area Hijir Ismail."
+            },
 
-        const mobileMenuBtn = document.getElementById('mobile-menu-btn');
-        const mobileMenu = document.getElementById('mobile-menu');
+            // CHAPTER III: DO'A SA'I
+            {
+                id: "p18_1",
+                page: 18,
+                chapter: "III. DO'A SA'I",
+                category: "Sa'i",
+                title: "A. Do'a Ketika Hendak Mendaki Bukit Safa Sebelum Sa'i",
+                arabic: "بِسْمِ اللهِ الرَّحْمَنِ الرَّحِيمِ أَبْدَأُ بِمَا بَدَأَ اللَّهُ بِهِ وَرَسُولُهُ\nإِنَّ الصَّفَا وَالْمَرْوَةَ مِنْ شَعَائِرِ اللَّهِ, فَمَنْ حَجَّ الْبَيْتَ أَوِ اعْتَمَرَ فَلَا جُنَاحَ عَلَيْهِ أَنْ يَطَّوَّفَ بِهِمَا وَمَنْ تَطَوَّعَ خَيْرًا فَإِنَّ اللَّهَ شَاكِرٌ عَلِيمٌ.",
+                notes: "Dibaca saat melangkah menuju bukit Safa awal Sa'i."
+            },
+            {
+                id: "p18_2",
+                page: 18,
+                chapter: "III. DO'A SA'I",
+                category: "Sa'i",
+                title: "B. Do'a Di Atas Bukit Safa Ketika Menghadap Ka'bah",
+                arabic: "اللهُ أَكْبَرُ اللَّهُ أَكْبَرُ اللَّهُ أَكْبَرُ وَلِلَّهِ الْحَمْدُ\nاللهُ أَكْبَرُ عَلَى مَا هَدَانَا وَالْحَمْدُ لِلَّهِ عَلَى مَا أَوْلَانَا\nلَا إِلَهَ إِلَّا اللَّهُ وَحْدَهُ لَا شَرِيكَ لَهُ لَهُ الْمُلْكُ وَلَهُ الْحَمْدُ يُحْيِي وَيُمِيتُ بِيَدِهِ الْخَيْرُ وَهُوَ عَلَى كُلِّ شَيْءٍ قَدِيرٌ.",
+                notes: "Berdiri di bukit Safa menghadap Ka'bah."
+            },
+            {
+                id: "p19_1",
+                page: 19,
+                chapter: "III. DO'A SA'I",
+                category: "Sa'i",
+                title: "C. Do'a Sa'i - Perjalanan Ke-1 (Safa ke Marwah)",
+                arabic: "اللهُ أَكْبَرُ اللهُ أَكْبَرُ اللهُ أَكْبَرُ اللَّهُ أَكْبَرُ كَبِيرًا وَالْحَمْدُ لِلَّهِ كَثِيرًا وَسُبْحَانَ اللَّهِ الْعَظِيمِ وَبِحَمْدِهِ الْكَرِيمِ بُكْرَةً وَأَصِيلًا, وَمِنَ اللَّيْلِ فَاسْجُدْ لَهُ وَسَبِّحْهُ لَيْلًا طَوِيلًا. لَا إِلَهَ إِلَّا اللَّهُ وَحْدَهُ أَنْجَزَ وَعْدَهُ وَنَصَرَ عَبْدَهُ وَأَعَزَّ جُنْدَهُ وَهَزَمَ الْأَحْزَابَ وَحْدَهُ. لَا شَيْءٍ قَبْلَهُ وَلَا بَعْدَهُ يُحْيِي وَيُمِيتُ وَهُوَ حَيٌّ دَائِمٌ لَا يَمُوتُ وَلَا يَفُوتُ أَبَدًا بِيَدِهِ الْخَيْرُ وَإِلَيْهِ الْمَصِيرُ وَهُوَ عَلَى كُلِّ شَيْءٍ قَدِيرٌ\n\n[Diantara Dua Pilar Hijau Membaca]:\nرَبِّ اغْفِرْ وَارْحَمْ وَاعْفُ وَتَكَرَّمْ وَتَجَاوَزْ عَمَّا تَعْلَمُ إِنَّكَ تَعْلَمُ مَا لَا نَعْلَمُ إِنَّكَ أَنْتَ اللَّهُ الْأَعَزُّ الْأَكْرَمُ.\n\n[Ketika Mendekati Bukit Marwah]:\nإِنَّ الصَّفَا وَالْمَرْوَةَ مِنْ شَعَائِرِ اللَّهِ فَمَنْ حَجَّ الْبَيْتَ أَوِ اعْتَمَرَ فَلَا جُنَاحَ عَلَيْهِ أَنْ يَطَّوَّفَ بِهِمَا وَمَنْ تَطَوَّعَ خَيْرًا فَإِنَّ اللَّهَ شَاكِرٌ عَلِيمٌ",
+                notes: "Halaman 19-20. Dari Bukit Safa berjalan menuju Marwah."
+            },
+            {
+                id: "p20_1",
+                page: 20,
+                chapter: "III. DO'A SA'I",
+                category: "Sa'i",
+                title: "C. Do'a Sa'i - Perjalanan Ke-2 (Marwah ke Safa)",
+                arabic: "اللهُ أَكْبَرُ اللهُ أَكْبَرُ اللَّهُ أَكْبَرُ وَلِلَّهِ الْحَمْدُ.\nلَا إِلَهَ إِلَّا اللَّهُ الْوَاحِدُ الْفَرْدُ الصَّمَدُ الَّذِي لَمْ يَتَّخِذْ صَاحِبَةً وَلَا وَلَدًا وَلَمْ يَكُنْ لَهُ شَرِيكٌ فِي الْمُلْكِ وَلَمْ يَكُنْ لَهُ وَلِيٌّ مِنَ الذُّلِّ وَكَبِّرْهُ تَكْبِيرًا.\nاللَّهُمَّ إِنَّكَ قُلْتَ فِي كِتَابِكَ الْمُنَزَّلِ: ادْعُونِي أَسْتَجِبْ لَكُمْ دَعَوْنَاكَ رَبَّنَا فَاغْفِرْ لَنَا كَمَا وَعَدْتَنَا إِنَّكَ لَا تُخْلِفُ الْمِيعَادَ.\nرَبَّنَا إِنَّنَا سَمِعْنَا مُنَادِيًا يُنَادِي لِلْإِيمَانِ أَنْ آمِنُوا بِرَبِّكُمْ فَآمَنَّا رَبَّنَا فَاغْفِرْ لَنَا ذُنُوبَنَا وَكَفِّرْ عَنَّا سَيِّئَاتِنَا وَتَوَفَّنَا مَعَ الْأَبْرَارِ.\nرَبَّنَا وَآتِنَا مَا وَعَدْتَنَا عَلَى رُسُلِكَ وَلَا تُخْزِنَا يَوْمَ الْقِيَامَةِ إِنَّكَ لَا تُخْلِفُ الْمِيعَادَ.\nرَبَّنَا عَلَيْكَ تَوَكَّلْنَا وَإِلَيْكَ أَنَبْنَا وَإِلَيْكَ الْمَصِيرُ.\nرَبَّنَا اغْفِرْ لَنَا وَلِإِخْوَانِنَا الَّذِينَ سَبَقُونَا بِالْإِيمَانِ وَلَا تَجْعَلْ فِي قُلُوبِنَا غِلًّا لِلَّذِينَ آمَنُوا رَبَّنَا إِنَّكَ رَءُوفٌ رَحِيمٌ.",
+                notes: "Halaman 20-21. Perjalanan ke-2 dari Bukit Marwah kembali ke Safa."
+            },
+            {
+                id: "p22_1",
+                page: 22,
+                chapter: "III. DO'A SA'I",
+                category: "Sa'i",
+                title: "C. Do'a Sa'i - Perjalanan Ke-3 (Safa ke Marwah)",
+                arabic: "اللهُ أَكْبَرُ اللَّهُ أَكْبَرُ اللَّهُ أَكْبَرُ وَلِلَّهِ الْحَمْدُ\nرَبَّنَا أَتْمِمْ لَنَا نُورَنَا وَاغْفِرْ لَنَا إِنَّكَ عَلَى كُلِّ شَيْءٍ قَدِيرٌ.\nاللَّهُمَّ إِنِّي أَسْأَلُكَ الخَيْرَ كُلَّهُ عَاجِلَهُ وَآجِلَهُ وَأَسْتَغْفِرُكَ لِذَنْبِي وَأَسْأَلُكَ رَحْمَتَكَ يَا أَرْحَمَ الرَّاحِمِينَ.",
+                notes: "Perjalanan ke-3 dari Safa ke Marwah."
+            },
+            {
+                id: "p22_2",
+                page: 22,
+                chapter: "III. DO'A SA'I",
+                category: "Sa'i",
+                title: "C. Do'a Sa'i - Perjalanan Ke-4 (Marwah ke Safa)",
+                arabic: "اللهُ أَكْبَرُ اللهُ أَكْبَرُ اللَّهُ أَكْبَرُ وَلِلَّهِ الْحَمْدُ.\nاللَّهُمَّ إِنِّي أَسْأَلُكَ مِنْ خَيْرِ مَا تَعْلَمُ وَأَعُوذُ بِكَ مِنْ شَرِّ مَا تَعْلَمُ وَأَسْتَغْفِرُكَ مِنْ كُلِّ مَا تَعْلَمُ إِنَّكَ أَنْتَ عَلَّامُ الْغُيُوبِ.\nلَا إِلَهَ إِلَّا اللَّهُ الْمَلِكُ الْحَقُّ الْمُبِينُ مُحَمَّدٌ رَسُولُ اللَّهِ صَادِقُ الْوَعْدِ الْأَمِينُ.\nاللَّهُمَّ إِنِّي أَسْأَلُكَ كَمَا هَدَيْتَنِي لِلْإِسْلَامِ أَنْ لَا تَنْزِعَهُ مِنِّي حَتَّى تَتَوَفَّانِي وَأَنَا مُسْلِمٌ\nاللَّهُمَّ اجْعَلْ فِي قَلْبِي نُورًا وَفِي سَمْعِي نُورًا وَفِي بَصَرِي نُورًا.\nاللَّهُمَّ اشْرَحْ لِي صَدْرِي وَيَسِّرْ لِي أَمْرِي وَأَعُوذُ بِكَ مِنْ وَسَاوِسِ الصَّدْرِ وَشَتَاتِ الْأَمْرِ وَفِتْنَةِ الْقَبْرِ.\nاللَّهُمَّ إِنِّي أَعُوذُ بِكَ مِنْ شَرِّ مَا يَلِجُ فِي اللَّيْلِ وَشَرِّ مَا يَلِجُ فِي النَّهَارِ وَمِنْ شَرِّ مَا تَهُبُّ بِهِ الرِّيَاحُ يَا أَرْحَمَ الرَّاحِمِينَ.\nسُبْحَانَكَ مَا عَبَدْنَاكَ حَقَّ عِبَادَتِكَ يَا اللَّهُ\nسُبْحَانَكَ مَا ذَكَرْنَاكَ حَقَّ ذِكْرِكَ يَا اللَّهُ.",
+                notes: "Halaman 22-24. Perjalanan ke-4 dari Marwah ke Safa."
+            },
+            {
+                id: "p24_1",
+                page: 24,
+                chapter: "III. DO'A SA'I",
+                category: "Sa'i",
+                title: "C. Do'a Sa'i - Perjalanan Ke-5 (Safa ke Marwah)",
+                arabic: "اللهُ أَكْبَرُ اللهُ أَكْبَرُ اللَّهُ أَكْبَرُ وَلِلَّهِ الْحَمْدُ.\nسُبْحَانَكَ مَا شَكَرْنَاكَ حَقَّ شُكْرِكَ يَا اللَّهُ.\nسُبْحَانَكَ مَا أَعْلَى شَأْنَكَ يَا اللَّهُ.\nاللَّهُمَّ حَبِّبْ إِلَيْنَا الْإِيمَانَ وَزَيِّنْهُ فِي قُلُوبِنَا وَكَرِّهْ إِلَيْنَا الْكُفْرَ وَالْفُسُوقَ وَالْعِصْيَانَ وَاجْعَلْنَا مِنَ الرَّاشِدِينَ.",
+                notes: "Halaman 24-25. Perjalanan ke-5 dari Safa ke Marwah."
+            },
+            {
+                id: "p25_1",
+                page: 25,
+                chapter: "III. DO'A SA'I",
+                category: "Sa'i",
+                title: "C. Do'a Sa'i - Perjalanan Ke-6 (Marwah ke Safa)",
+                arabic: "اللهُ أَكْبَرُ اللهُ أَكْبَرُ اللَّهُ أَكْبَرُ وَلِلَّهِ الْحَمْدُ.\nلَا إِلَهَ إِلَّا اللَّهُ وَحْدَهُ صَدَقَ وَعْدَهُ وَنَصَرَ عَبْدَهُ وَهَزَمَ الْأَحْزَابَ وَحْدَهُ.\nلَا إِلَهَ إِلَّا اللَّهُ وَلَا نَعْبُدُ إِلَّا إِيَّاهُ مُخْلِصِينَ لَهُ الدِّينَ وَلَوْ كَرِهَ الْكَافِرُونَ.\nاللَّهُمَّ إِنِّي أَسْأَلُكَ الْهُدَى وَالتَّقَى وَالْعَفَافَ وَالْغِنَى.\nاللَّهُمَّ لَكَ الْحَمْدُ كَالَّذِي تَقُولُ وَخَيْرًا مِمَّا تَقُولُ.\nاللَّهُمَّ إِنَّا نَسْأَلُكَ رِضَاكَ وَالْجَنَّةَ وَنَعُوذُ بِكَ مِنْ سَخَطِكَ وَالنَّارِ وَمَا يُقَرِّبُنِي إِلَيْهَا مِنْ قَوْلٍ أَوْ فِعْلٍ أَوْ عَمَلٍ.\nاللَّهُمَّ بِنُورِكَ اهْتَدَيْنَا وَبِفَضْلِكَ اسْتَغْنَيْنَا وَفِي كَنَفِكَ وَإِنْعَامِكَ وَعَطَائِكَ وَإِحْسَانِكَ أَصْبَحْنَا وَأَمْسَيْنَا.\nأَنْتَ الْأَوَّلُ فَلَا شَيْءَ قَبْلَكَ وَأَنْتَ الْآخِرُ فَلَا شَيْءَ بَعْدَكَ وَأَنْتَ الظَّاهِرُ فَلَا شَيْءَ فَوْقَكَ وَأَنْتَ الْبَاطِنُ فَلَا شَيْءَ دُونَكَ.\nنَعُوذُ بِكَ مِنَ الْفَلَسِ وَالْكَسَلِ وَعَذَابِ الْقَبْرِ وَفِتْنَةِ الْغِنَى وَنَسْأَلُكَ الْفَوْزَ بِالْجَنَّةِ.",
+                notes: "Halaman 25-27. Perjalanan ke-6 dari Marwah ke Safa."
+            },
+            {
+                id: "p27_1",
+                page: 27,
+                chapter: "III. DO'A SA'I",
+                category: "Sa'i",
+                title: "C. Do'a Sa'i - Perjalanan Ke-7 (Safa ke Marwah)",
+                arabic: "اللهُ أَكْبَرُ اللهُ أَكْبَرُ اللَّهُ أَكْبَرُ كَبِيرًا وَالْحَمْدُ لِلَّهِ كَثِيرًا\nاللَّهُمَّ حَبِّبْ إِلَيْنَا الْإِيمَانَ وَزَيِّنْهُ فِي قُلُوبِنَا وَكَرِّهْ إِلَيْنَا الْكُفْرَ وَالْفُسُوقَ وَالْعِصْيَانَ وَاجْعَلْنَا مِنَ الرَّاشِدِينَ.",
+                notes: "Halaman 27-28. Perjalanan ke-7 (terakhir) Sa'i menuju Marwah."
+            },
+            {
+                id: "p28_1",
+                page: 28,
+                chapter: "III. DO'A SA'I",
+                category: "Sa'i",
+                title: "D. Do'a Di Bukit Marwah Selesai Sa'i",
+                arabic: "اللَّهُمَّ رَبَّنَا تَقَبَّلْ مِنَّا وَعَافِنَا وَاعْفُ عَنَّا وَعَلَى طَاعَتِكَ وَشُكْرِكَ أَعِنَّا وَلَا إِلَى غَيْرِكَ تَكِلْنَا وَعَلَى الْإِيمَانِ وَالْإِسْلَامِ الْكَامِلِ جَمِيعًا تَوَفَّنَا وَأَنْتَ رَاضٍ عَنَّا.\nاللَّهُمَّ ارْحَمْنِي بِتَرْكِ الْمَعَاصِي أَبَدًا مَا أَبْقَيْتَنِي وَارْحَمْنِي أَنْ أَتَكَلَّفَ مَا لَا يَعْنِينِي وَارْزُقْنِي حُسْنَ النَّظَرِ فِيمَا يُرْضِيكَ عَنِّي يَا أَرْحَمَ الرَّاحِمِينَ.",
+                notes: "Dibaca berhadapan dengan Ka'bah usai menyelesaikan 7 putaran Sa'i di Bukit Marwah."
+            },
+            {
+                id: "p29_1",
+                page: 29,
+                chapter: "III. DO'A SA'I",
+                category: "Tahalul",
+                title: "Do'a Waktu & Setelah Menggunting Rambut (Tahalul)",
+                arabic: "[Saat Menggunting Rambut]:\nاللهُ أَكْبَرُ اللَّهُ أَكْبَرُ اللَّهُ أَكْبَرُ\nالْحَمْدُ لِلَّهِ عَلَى مَا هَدَانَا وَالْحَمْدُ لِلَّهِ عَلَى مَا أَنْعَمَنَا بِهِ عَلَيْنَا.\nاللَّهُمَّ هَذِهِ نَاصِيَتِي فَتَقَبَّلْ مِنِّي وَاغْفِرْ ذُنُوبِي.\nاللَّهُمَّ اغْفِرْ لِلْمُحَلِّقِينَ وَالْمُقَصِّرِينَ يَا وَاسِعَ الْمَغْفِرَةِ.\nاللَّهُمَّ اثْبُتْ لِي بِكُلِّ شَعْرَةٍ حَسَنَةً وَامْحُ عَنِّي بِهَا سَيِّئَةً وَارْفَعْ لِي بِهَا عِنْدَكَ دَرَجَةً.\n\n[Setelah Menggunting Rambut]:\nالْحَمْدُ لِلَّهِ الَّذِي قَضَى عَنَّا مَنَاسِكَنَا.\nاللَّهُمَّ زِدْنَا إِيمَانًا وَيَقِينًا وَعَوْنًا وَاغْفِرْ لَنَا وَلِوَالِدَيْنَا وَلِسَائِرِ الْمُسْلِمِينَ وَالْمُسْلِمَاتِ.",
+                notes: "Dibaca saat memotong rambut (Tahalul) mengakhiri ritual ihram."
+            },
 
-        mobileMenuBtn.addEventListener('click', () => {
-            mobileMenu.classList.toggle('hidden');
-        });
+            // CHAPTER IV: ARAFAH & WUKUF
+            {
+                id: "p30_1",
+                page: 30,
+                chapter: "IV. DO'A BERANGKAT KE ARAFAH DAN DO'A WUKUF",
+                category: "Arafah & Wukuf",
+                title: "A. Do'a Ketika Berangkat Ke Arafah",
+                arabic: "اللَّهُمَّ إِلَيْكَ تَوَجَّهْتُ وَإِلَى وَجْهِكَ الْكَرِيمِ أَرَدْتُ فَاجْعَلْ ذَنْبِي مَغْفُورًا وَحَجِّي مَبْرُورًا وَارْحَمْنِي وَلَا تُخَيِّبْنِي إِنَّكَ عَلَى كُلِّ شَيْءٍ قَدِيرٌ.",
+                notes: "Dibaca saat perjalanan bergerak menuju padang Arafah tanggal 8/9 Dzulhijjah."
+            },
+            {
+                id: "p30_2",
+                page: 30,
+                chapter: "IV. DO'A BERANGKAT KE ARAFAH DAN DO'A WUKUF",
+                category: "Arafah & Wukuf",
+                title: "B. Do'a Ketika Masuk Arafah",
+                arabic: "اللَّهُمَّ إِلَيْكَ تَوَجَّهْتُ وَبِكَ اعْتَصَمْتُ وَعَلَيْكَ تَوَكَّلْتُ اللَّهُمَّ اجْعَلْنِي مِمَّنْ تُبَاهِي بِهِ الْيَوْمَ مَلَائِكَتَكَ إِنَّكَ عَلَى كُلِّ شَيْءٍ قَدِيرٌ.",
+                notes: "Dibaca saat memasuki batas Padang Arafah."
+            },
+            {
+                id: "p30_3",
+                page: 30,
+                chapter: "IV. DO'A BERANGKAT KE ARAFAH DAN DO'A WUKUF",
+                category: "Arafah & Wukuf",
+                title: "C. Do'a Ketika Melihat Jabal Rahmah",
+                arabic: "اللَّهُمَّ اغْفِرْ لِي وَتُبْ عَلَيَّ وَأَعْطِنِي سُؤْلِي وَوَجِّهْ لِي الْخَيْرَ أَيْنَمَا تَوَجَّهْتُ.\nسُبْحَانَ اللَّهِ وَالْحَمْدُ لِلَّهِ وَلَا إِلَهَ إِلَّا اللَّهُ وَاللَّهُ أَكْبَرُ.",
+                notes: "Dibaca tatkala memandang bukit Jabal Rahmah di Arafah."
+            },
+            {
+                id: "p31_1",
+                page: 31,
+                chapter: "IV. DO'A BERANGKAT KE ARAFAH DAN DO'A WUKUF",
+                category: "Arafah & Wukuf",
+                title: "D. Do'a & Dzikir Wukuf Di Arafah (Bagian 1 - 4)",
+                arabic: "(1). أَسْتَغْفِرُ اللهَ الْعَظِيمَ الَّذِي لَا إِلَهَ إِلَّا هُوَ الْحَيُّ الْقَيُّومُ وَأَتُوبُ إِلَيْهِ (100x)\n\n(2). لَبَّيْكَ اللَّهُمَّ لَبَّيْكَ لَبَّيْكَ لَا شَرِيكَ لَكَ لَبَّيْكَ إِنَّ الْحَمْدَ وَالنِّعْمَةَ لَكَ وَالْمُلْكَ لَا شَرِيكَ لَكَ (3x)\n\n(3). اللَّهُ أَكْبَرُ اللَّهُ أَكْبَرُ اللَّهُ أَكْبَرُ لَا إِلَهَ إِلَّا اللَّهُ وَاللَّهُ أَكْبَرُ اللَّهُ أَكْبَرُ وَلِلَّهِ الْحَمْدُ (3x)\n\n(4). لَا إِلَهَ إِلَّا اللَّهُ وَحْدَهُ لَا شَرِيكَ لَهُ لَهُ الْمُلْكُ وَلَهُ الْحَمْدُ يُحْيِي وَيُمِيتُ بِيَدِهِ الْخَيْرُ وَهُوَ عَلَى كُلِّ شَيْءٍ قَدِيرٌ (100x)",
+                notes: "Halaman 31. Dzikir utama saat puncak Wukuf Arafah."
+            },
+            {
+                id: "p32_1",
+                page: 32,
+                chapter: "IV. DO'A BERANGKAT KE ARAFAH DAN DO'A WUKUF",
+                category: "Arafah & Wukuf",
+                title: "D. Do'a & Dzikir Wukuf Di Arafah (Bagian 5 - 7 Surah Al-Fatihah)",
+                arabic: "(5). لَا حَوْلَ وَلَا قُوَّةَ إِلَّا بِاللَّهِ الْعَلِيِّ الْعَظِيمِ. أَشْهَدُ أَنَّ اللَّهَ عَلَى كُلِّ شَيْءٍ قَدِيرٌ وَأَنَّ اللَّهَ قَدْ أَحَاطَ بِكُلِّ شَيْءٍ عِلْمًا.\n\n(6). أَعُوذُ بِاللَّهِ مِنَ الشَّيْطَانِ الرَّجِيمِ. إِنَّ اللَّهَ هُوَ السَّمِيعُ الْعَلِيمُ (3x)\n\n(7). Surah Al-Fatihah (3x):\nبِسْمِ اللَّهِ الرَّحْمَنِ الرَّحِيمِ. الْحَمْدُ لِلَّهِ رَبِّ الْعَالَمِينَ. الرَّحْمَنِ الرَّحِيمِ. مَالِكِ يَوْمِ الدِّينِ. إِيَّاكَ نَعْبُدُ وَإِيَّاكَ نَسْتَعِينُ. اهْدِنَا الصِّرَاطَ الْمُسْتَقِيمَ. صِرَاطَ الَّذِينَ أَنْعَمْتَ عَلَيْهِمْ غَيْرِ الْمَغْضُوبِ عَلَيْهِمْ وَلَا الضَّالِّينَ. آمِينَ.",
+                notes: "Halaman 32. Dibaca berulang-ulang saat suasana hening wukuf."
+            },
+            {
+                id: "p33_1",
+                page: 33,
+                chapter: "IV. DO'A BERANGKAT KE ARAFAH DAN DO'A WUKUF",
+                category: "Arafah & Wukuf",
+                title: "D. Do'a & Dzikir Wukuf Di Arafah (Bagian 8 - 10 Doa Utama)",
+                arabic: "(8). Surah Al-Ikhlas (100x):\nبِسْمِ اللَّهِ الرَّحْمَنِ الرَّحِيمِ. قُلْ هُوَ اللَّهُ أَحَدٌ. اللَّهُ الصَّمَدُ. لَمْ يَلِدْ وَلَمْ يُولَدْ. وَلَمْ يَكُنْ لَهُ كُفُوًا أَحَدٌ.\n\n(9). Shalawat Nabi (100x):\nصَلَّى اللَّهُ وَمَلَائِكَتُهُ عَلَى النَّبِيِّ الْأُمِّيِّ وَعَلَى آلِهِ وَعَلَيْهِ السَّلَامُ وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ.\n\n(10). Doa Khusyu Wukuf:\nاللَّهُمَّ إِنِّي أَسْأَلُكَ بِوَجْهِكَ الْكَرِيمِ وَجُودِكَ الْقَدِيمِ وَبِاسْمِكَ الْأَعْظَمِ أَنْ تُصَلِّيَ عَلَى سَيِّدِنَا مُحَمَّدٍ وَأَنْ تَغْفِرَ لَنَا وَلِوَالِدَيْنَا وَأَوْلَادِنَا وَإِخْوَانِنَا وَأَقْرِبَائِنَا وَمَشَايِخِنَا وَأَصْحَابِنَا وَأَزْوَاجِنَا وَأَصْدِقَائِنَا وَلِمَنْ أَوْصَانَا بِالدُّعَاءِ...",
+                notes: "Halaman 33-34. Doa munajat paling afdhal saat wukuf."
+            },
 
-        function toggleMobileMenu() {
-            mobileMenu.classList.add('hidden');
-        }
+            // CHAPTER V: MUZDALIFAH & MINA
+            {
+                id: "p35_1",
+                page: 35,
+                chapter: "V. DO'A DI MUZDALIFAH DAN MINA",
+                category: "Muzdalifah & Mina",
+                title: "A. Do'a Ketika Sampai Di Muzdalifah",
+                arabic: "اللَّهُمَّ إِنَّ هَذِهِ مُزْدَلِفَةٌ جُمِعَتْ فِيهَا أَلْسِنَةٌ مُخْتَلِفَةٌ نَسْأَلُكَ حَوَائِجَ مُتَنَوِّعَةً فَاجْعَلْنِي مِمَّنْ دَعَاكَ فَاسْتَجَبْتَ لَهُ وَتَوَكَّلَ عَلَيْكَ فَكَفَيْتَهُ يَا أَرْحَمَ الرَّاحِمِينَ.",
+                notes: "Dibaca saat malam mabit di Muzdalifah mengumpulkan batu kerikil."
+            },
+            {
+                id: "p35_2",
+                page: 35,
+                chapter: "V. DO'A DI MUZDALIFAH DAN MINA",
+                category: "Muzdalifah & Mina",
+                title: "B. Do'a Ketika Sampai Di Mina",
+                arabic: "اللَّهُمَّ هَذَا مِنًى فَامْنُنْ عَلَيَّ بِمَا مَنَنْتَ بِهِ عَلَى أَوْلِيَائِكَ وَأَهْلِ طَاعَتِكَ.",
+                notes: "Dibaca saat menginjakkan kaki di perkemahan Mina."
+            },
+            {
+                id: "p35_3",
+                page: 35,
+                chapter: "V. DO'A DI MUZDALIFAH DAN MINA",
+                category: "Muzdalifah & Mina",
+                title: "C. Do'a Melontar Jumrah (Tiap 1 Lemparan)",
+                arabic: "بِسْمِ اللهِ اللهُ أَكْبَرُ. رَجْمًا لِلشَّيَاطِينِ وَرِضًا لِلرَّحْمَنِ. اللَّهُمَّ اجْعَلْهُ حَجًّا مَبْرُورًا وَسَعْيًا مَشْكُورًا.",
+                notes: "Dibaca setiap kali melempar 1 kerikil ke Tugu Jumrah (7x per jumrah)."
+            },
+            {
+                id: "p36_1",
+                page: 36,
+                chapter: "V. DO'A DI MUZDALIFAH DAN MINA",
+                category: "Muzdalifah & Mina",
+                title: "D. Do'a Setelah Melempar Tiga Jumrah",
+                arabic: "الْحَمْدُ لِلَّهِ حَمْدًا كَثِيرًا طَيِّبًا مُبَارَكًا فِيهِ.\nاللَّهُمَّ لَا أُحْصِي ثَنَاءً عَلَيْكَ أَنْتَ كَمَا أَثْنَيْتَ عَلَى نَفْسِكَ.\nاللَّهُمَّ إِلَيْكَ أَفَضْتُ وَمِنْ عَذَابِكَ أَشْفَقْتُ وَإِلَيْكَ رَغِبْتُ فَاقْبَلْ نُسُكِي وَعَظِّمْ أَجْرِي وَارْحَمْ تَضَرُّعِي وَاقْبَلْ تَوْبَتِي وَأَقِلْ عَثْرَتِي وَاسْتَجِبْ دَعْوَتِي وَأَعْطِنِي سُؤْلِي.\nاللَّهُمَّ رَبَّنَا تَقَبَّلْ مِنَّا وَلَا تَجْعَلْنَا مِنَ الْمُجْرِمِينَ وَأَدْخِلْنَا فِي عِبَادِكَ الصَّالِحِينَ يَا أَرْحَمَ الرَّاحِمِينَ.",
+                notes: "Dibaca usai melempar Jumrah Ula, Wusta, dan Aqabah."
+            },
 
-        // Helper function to return active Apps Script API url
-        function getApiUrl() {
-            if (APPS_SCRIPT_URL && APPS_SCRIPT_URL !== "TEMPEL_URL_EXEC_GOOGLE_APPS_SCRIPT_DI_SINI") {
-                return APPS_SCRIPT_URL.trim();
+            // CHAPTER VI: TAWAF WADA'
+            {
+                id: "p36_2",
+                page: 36,
+                chapter: "VI. DO'A TAWAF WADA'",
+                category: "Tawaf Wada'",
+                title: "A. Do'a Tawaf Wada' (Setiap Putaran)",
+                arabic: "بِسْمِ اللَّهِ اللَّهُ أَكْبَرُ سُبْحَانَ اللَّهِ وَالْحَمْدُ لِلَّهِ وَلَا إِلَهَ إِلَّا اللَّهُ وَاللَّهُ أَكْبَرُ وَلَا حَوْلَ وَلَا قُوَّةَ إِلَّا بِاللَّهِ الْعَلِيِّ الْعَظِيمِ. وَالصَّلَاةُ وَالسَّلَامُ عَلَى رَسُولِ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ.\nاللَّهُمَّ إِيمَانًا بِكَ وَتَصْدِيقًا بِكِتَابِكَ وَوَفَاءً بِعَهْدِكَ وَاتَّبَاعًا لِسُنَّةِ نَبِيِّكَ مُحَمَّدٍ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ.\nإِنَّ الَّذِي فَرَضَ عَلَيْكَ الْقُرْآنَ لَرَادُّكَ إِلَى مَعَادٍ.\nيَا مُعِيدُ أَعِدْنِي يَا سَمِيعُ أَسْمِعْنِي يَا جَبَّارُ اجْبُرْنِي يَا سَتَّارُ اسْتُرْنِي يَا رَحْمَنُ ارْحَمْنِي يَا رَدَّادُ رُدَّنِي إِلَى بَيْتِكَ هَذَا وَارْزُقْنِي الْعَوْدَ ثُمَّ الْعَوْدَ كَرَّةً بَعْدَ مَرَّةٍ تَائِبُونَ عَابِدُونَ سَائِحُونَ لِرَبِّنَا حَامِدُونَ.\nصَدَقَ اللَّهُ وَعْدَهُ وَنَصَرَ عَبْدَهُ وَهَزَمَ الْأَحْزَابَ وَحْدَهُ.\nاللَّهُمَّ احْفَظْنِي عَنْ يَمِينِي وَعَنْ يَسَارِي وَمِنْ قُدَّامِي وَمِنْ وَرَاءِ ظَهْرِي وَمِنْ فَوْقِي وَمِنْ تَحْتِي حَتَّى تُوَصِّلَنِي إِلَى أَهْلِي وَبَلَدِي.\nاللَّهُمَّ هَوِّنْ عَلَيْنَا السَّفَرَ وَاطْوِ لَنَا الْأَرْضَ.\nاللَّهُمَّ اصْحَبْنَا فِي سَفَرِنَا وَاخْلُفْنَا فِي أَهْلِنَا يَا أَرْحَمَ الرَّاحِمِينَ وَيَا رَبَّ الْعَالَمِينَ.",
+                notes: "Halaman 36-37. Dibaca setiap putaran tawaf perpisahan meninggalkan Makkah."
+            },
+            {
+                id: "p38_1",
+                page: 38,
+                chapter: "VI. DO'A TAWAF WADA'",
+                category: "Tawaf Wada'",
+                title: "B. Do'a Setelah Tawaf Wada'",
+                arabic: "اللَّهُمَّ إِنَّ الْبَيْتَ بَيْتُكَ وَالْعَبْدَ عَبْدُكَ وَابْنُ عَبْدِكَ وَابْنُ أَمَتِكَ حَمَلْتَنِي عَلَى مَا سَخَّرْتَ لِي مِنْ خَلْقِكَ حَتَّى سَيَّرْتَنِي إِلَى بَلَدِكَ وَبَلَّغْتَنِي بِنِعْمَتِكَ حَتَّى أَعَنْتَنِي عَلَى قَضَاءِ مَنَاسِكِكَ.\nفَإِنْ كُنْتَ رَضِيتَ عَنِّي فَازْدَدْ عَنِّي رِضًا وَإِلَّا فَمُنَّ الْآنَ عَلَيَّ قَبْلَ تَبَاعُدِي عَنْ بَيْتِكَ.\nهَذَا أَوَانُ انْصِرَافِي إِنْ أَذِنْتَ لِي غَيْرَ مُسْتَبْدِلٍ بِكَ وَلَا بِبَيْتِكَ وَلَا رَاغِبٍ عَنْكَ وَلَا عَنْ بَيْتِكَ.\nاللَّهُمَّ أَصْحِبْنِيَ الْعَافِيَةَ فِي بَدَنِي وَالْعِصْمَةَ فِي دِينِي وَأَحْسِنْ مُنْقَلَبِي وَارْزُقْنِي طَاعَتَكَ أَبَدًا مَا أَبْقَيْتَنِي وَاجْمَعْ لِي خَيْرَ الدُّنْيَا وَالْآخِرَةِ إِنَّكَ عَلَى كُلِّ شَيْءٍ قَدِيرٌ.\nاللَّهُمَّ لَا تَجْعَلْ هَذَا آخِرَ الْعَهْدِ بِبَيْتِكَ الْحَرَامِ وَإِنْ جَعَلْتَهُ آخِرَ الْعَهْدِ فَعَوِّضْنِي عَنْهُ الْجَنَّةَ بِرَحْمَتِكَ يَا أَرْحَمَ الرَّاحِمِينَ آمِينَ يَا رَبَّ الْعَالَمِينَ.",
+                notes: "Halaman 38. Dibaca di Multazam/pintu keluar Masjidil Haram."
+            },
+
+            // CHAPTER VII: ZIARAH MADINAH
+            {
+                id: "p39_1",
+                page: 39,
+                chapter: "VII. DO'A ZIARAH DI MADINAH",
+                category: "Ziarah Madinah",
+                title: "A. Do'a Masuk Kota Madinah",
+                arabic: "اللَّهُمَّ هَذَا حَرَمُ رَسُولِكَ فَاجْعَلْهُ وِقَايَةً لِي مِنَ النَّارِ وَأَمَانَةً مِنَ الْعَذَابِ وَسُوءِ الْحِسَابِ.",
+                notes: "Dibaca tatkala mulai memasuki perbatasan Kota Madinah Al-Munawwarah."
+            },
+            {
+                id: "p39_2",
+                page: 39,
+                chapter: "VII. DO'A ZIARAH DI MADINAH",
+                category: "Ziarah Madinah",
+                title: "B. Do'a Masuk Masjid Nabawi",
+                arabic: "بِسْمِ اللَّهِ وَعَلَى مِلَّةِ رَسُولِ اللَّهِ.\nرَبِّ أَدْخِلْنِي مُدْخَلَ صِدْقٍ وَأَخْرِجْنِي مُخْرَجَ صِدْقٍ وَاجْعَلْ لِي مِنْ لَدُنْكَ سُلْطَانًا نَصِيرًا.\nاللَّهُمَّ صَلِّ عَلَى سَيِّدِنَا مُحَمَّدٍ وَعَلَى آلِ سَيِّدِنَا مُحَمَّدٍ وَاغْفِرْ لِي ذُنُوبِي وَافْتَحْ لِي أَبْوَابَ رَحْمَتِكَ وَأَدْخِلْنِي فِيهَا يَا أَرْحَمَ الرَّاحِمِينَ.",
+                notes: "Dibaca saat melangkah masuk pintu Masjid Nabawi."
+            },
+            {
+                id: "p40_1",
+                page: 40,
+                chapter: "VII. DO'A ZIARAH DI MADINAH",
+                category: "Ziarah Madinah",
+                title: "C. Do'a Salam Ketika Di Makam Rasulullah SAW",
+                arabic: "السَّلَامُ عَلَيْكَ يَا رَسُولَ اللَّهِ وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ.\nالسَّلَامُ عَلَيْكَ يَا نَبِيَّ اللَّهِ السَّلَامُ عَلَيْكَ يَا صَفْوَةَ اللَّهِ السَّلَامُ عَلَيْكَ يَا حَبِيبَ اللَّهِ.\nأَشْهَدُ أَنْ لَا إِلَهَ إِلَّا اللَّهُ وَحْدَهُ لَا شَرِيكَ لَهُ وَأَنَّكَ عَبْدُهُ وَرَسُولُهُ وَأَشْهَدُ أَنَّكَ بَلَّغْتَ الرِّسَالَةَ وَأَدَّيْتَ الْأَمَانَةَ وَنَصَحْتَ الْأُمَّةَ وَجَاهَدْتَ فِي سَبِيلِ اللَّهِ وَصَلَّى اللَّهُ عَلَيْكَ صَلَاةً دَائِمَةً إِلَى يَوْمِ الدِّينِ.\nاللَّهُمَّ آتِهِ الْوَسِيلَةَ وَالْفَضِيلَةَ وَالدَّرَجَةَ الرَّفِيعَةَ وَابْعَثْهُ مَقَامًا مَحْمُودًا الَّذِي وَعَدْتَهُ إِنَّكَ لَا تُخْلِفُ الْمِيعَادَ.",
+                notes: "Dibaca saat berhadapan dengan makam Rasulullah SAW."
+            },
+            {
+                id: "p41_1",
+                page: 41,
+                chapter: "VII. DO'A ZIARAH DI MADINAH",
+                category: "Ziarah Madinah",
+                title: "D. Do'a Salam Kepada Abu Bakar As Siddiq R.a",
+                arabic: "السَّلَامُ عَلَى سَيِّدِنَا أَبِي بَكْرٍ الصِّدِّيقِ رَضِيَ اللَّهُ عَنْهُ\nالسَّلَامُ عَلَيْكَ يَا خَلِيفَةَ رَسُولِ اللَّهِ السَّلَامُ عَلَيْكَ يَا صَاحِبَ رَسُولِ اللَّهِ فِي الْغَارِ السَّلَامُ عَلَيْكَ يَا مَنْ أَنْفَقَ مَالَهُ كُلَّهُ فِي حُبِّ اللَّهِ وَحُبِّ رَسُولِهِ.\nجَزَاكَ اللَّهُ عَنْ أُمَّةِ رَسُولِ اللَّهِ خَيْرَ الْجَزَاءِ.\nوَلَقَدْ خَلَفْتَ رَسُولَ اللَّهِ أَحْسَنَ الْخِلَافَةِ وَسَلَكْتَ طَرِيقَهُ وَمِنْهَاجَهُ خَيْرَ سُلُوكٍ وَنَصَرْتَ الْإِسْلَامَ وَوَصَلْتَ الْأَرْحَامَ وَلَمْ تَزَلْ قَائِمًا بِالْحَقِّ حَتَّى أَتَاكَ الْيَقِينُ.\nفَالسَّلَامُ عَلَيْكَ وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ.",
+                notes: "Dibaca saat berdiri di depan makam Sayyidina Abu Bakar R.a."
+            },
+            {
+                id: "p42_1",
+                page: 42,
+                chapter: "VII. DO'A ZIARAH DI MADINAH",
+                category: "Ziarah Madinah",
+                title: "E. Do'a Salam Kepada Umar Bin Khattab R.a",
+                arabic: "السَّلَامُ عَلَى سَيِّدِنَا عُمَرَ بْنِ الْخَطَّابِ رَضِيَ اللَّهُ عَنْهُ\nالسَّلَامُ عَلَيْكَ يَا مُظْهِرَ الْإِسْلَامِ السَّلَامُ عَلَيْكَ يَا فَارُوقُ السَّلَامُ عَلَيْكَ يَا مَنْ نَطَقْتَ بِالصَّوَابِ وَكَفَلْتَ الْأَيْتَامَ وَوَصَلْتَ الْأَرْحَامَ وَقَوِيَ الْإِسْلَامُ بِكَ.\nالسَّلَامُ عَلَيْكَ وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ.",
+                notes: "Dibaca saat berdiri di depan makam Sayyidina Umar R.a."
+            },
+            {
+                id: "p42_2",
+                page: 42,
+                chapter: "VII. DO'A ZIARAH DI MADINAH",
+                category: "Ziarah Madinah",
+                title: "F. Do'a Ketika Di Raudhah",
+                arabic: "بِسْمِ اللَّهِ الرَّحْمَنِ الرَّحِيمِ. الْحَمْدُ لِلَّهِ رَبِّ الْعَالَمِينَ حَمْدَ الشَّاكِرِينَ حَمْدًا يُوَافِي نِعَمَهُ وَيُكَافِئُ مَزِيدَهُ. يَا رَبَّنَا لَكَ الْحَمْدُ كَمَا يَنْبَغِي لِجَلَالِ وَجْهِكَ وَعَظِيمِ سُلْطَانِكَ. وَصَلَّى اللَّهُ عَلَى سَيِّدِنَا مُحَمَّدٍ وَعَلَى آلِهِ وَصَحْبِهِ أَجْمَعِينَ.\nاللَّهُمَّ اغْفِرْ لِي ذُنُوبِي وَلِوَالِدَيَّ وَلِأَجْدَادِي وَجَدَّاتِي وَلِأَقَارِبِي وَلِإِخْوَانِي وَلِمَشَايِخِي وَلِجَمِيعِ الْمُؤْمِنِينَ وَالْمُؤْمِنَاتِ وَالْمُسْلِمِينَ وَالْمُسْلِمَاتِ الْأَحْيَاءِ مِنْهُمْ وَالْأَمْوَاتِ بِرَحْمَتِكَ يَا أَرْحَمَ الرَّاحِمِينَ...",
+                notes: "Halaman 42-44. Dibaca saat berada di area suci Raudhah Mubarakah."
+            },
+            {
+                id: "p44_1",
+                page: 44,
+                chapter: "VII. DO'A ZIARAH DI MADINAH",
+                category: "Ziarah Madinah",
+                title: "G. Do'a Salam Waktu Berziarah Di Baqi'",
+                arabic: "السَّلَامُ عَلَيْكُمْ دَارَ قَوْمٍ مُؤْمِنِينَ وَأَتَاكُمْ مَا تُوعَدُونَ غَدًا مُؤَجَّلًا وَإِنَّا إِنْ شَاءَ اللَّهُ بِكُمْ لَاحِقُونَ اللَّهُمَّ اغْفِرْ لِأَهْلِ الْبَقِيعِ الْغَرْقَدِ.",
+                notes: "Dibaca saat berziarah ke pemakaman Baqi' Al-Gharqad Madinah."
+            },
+            {
+                id: "p45_1",
+                page: 45,
+                chapter: "VII. DO'A ZIARAH DI MADINAH",
+                category: "Ziarah Madinah",
+                title: "H. Do'a Salam Kepada Sayyidina Utsman Bin Affan R.a",
+                arabic: "السَّلَامُ عَلَيْكَ يَا ذَا النُّورَيْنِ عُثْمَانَ بْنَ عَفَّانَ.\nالسَّلَامُ عَلَيْكَ يَا ثَالِثَ الْخُلَفَاءِ الرَّاشِدِينَ.\nالسَّلَامُ عَلَيْكَ يَا مُجَهِّزَ جَيْشِ الْعُسْرَةِ بِالنَّقْدِ وَالْعَيْنِ وَجَامِعَ الْقُرْآنِ بَيْنَ الدَّفَّتَيْنِ\nجَزَاكَ اللَّهُ عَنْ أُمَّةِ رَسُولِ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ خَيْرَ الْجَزَاءِ.\nاللَّهُمَّ ارْضَ عَنْهُ وَارْفَعْ دَرَجَتَهُ وَأَكْرِمْ مَقَامَهُ وَأَجْزِلْ ثَوَابَهُ. آمِينَ.",
+                notes: "Dibaca saat berada di depan makam Sayyidina Utsman di Pemakaman Baqi'."
+            },
+            {
+                id: "p46_1",
+                page: 46,
+                chapter: "VII. DO'A ZIARAH DI MADINAH",
+                category: "Ziarah Madinah",
+                title: "I & J. Salam Kepada Sayyidina Hamzah R.a & Syuhada Uhud",
+                arabic: "[Salam Kepada Sayyidina Hamzah & Mus'ab Bin Umair]:\nالسَّلَامُ عَلَيْكَ يَا عَمَّ النَّبِيِّ سَيِّدَنَا حَمْزَةَ بْنَ عَبْدِ الْمُطَّلِبِ.\nالسَّلَامُ عَلَيْكَ يَا أَسَدَ اللَّهِ وَأَسَدَ رَسُولِ اللَّهِ.\nالسَّلَامُ عَلَيْكَ يَا سَيِّدَ الشُّهَدَاءِ.\nالسَّلَامُ عَلَيْكَ يَا مُصْعَبَ بْنَ عُمَيْرٍ يَا قَائِدَ الْمُخْتَارِ.\n\n[Salam Kepada Para Syuhada Uhud]:\nالسَّلَامُ عَلَيْكُمْ يَا شُهَدَاءَ أُحُدٍ. اللَّهُمَّ اجْزِهِمْ عَنِ الْإِسْلَامِ وَأَهْلِهِ أَفْضَلَ الْجَزَاءِ وَارْفَعْ دَرَجَاتِهِمْ وَأَكْرِمْ مَقَامَهُمْ بِفَضْلِكَ وَكَرَمِكَ يَا أَكْرَمَ الْأَكْرَمِينَ.",
+                notes: "Dibaca saat mengunjungi bukit dan makam Syuhada Uhud."
+            },
+            {
+                id: "p47_1",
+                page: 47,
+                chapter: "VII. DO'A ZIARAH DI MADINAH",
+                category: "Ziarah Madinah",
+                title: "K. Do'a Meninggalkan Madinah",
+                arabic: "اللَّهُمَّ صَلِّ عَلَى مُحَمَّدٍ وَعَلَى آلِ مُحَمَّدٍ وَلَا تَجْعَلْ آخِرَ الْعَهْدِ بِنَبِيِّكَ وَاحْطُطْ أَوْزَارِي بِزِيَارَتِهِ وَأَصْحِبْنِي فِي سَفَرِي السَّلَامَةَ وَيَسِّرْ رُجُوعِي إِلَى أَهْلِي وَوَطَنِي سَالِمًا يَا أَرْحَمَ الرَّاحِمِينَ.",
+                notes: "Dibaca saat perpisahan pamit meninggalkan kota Madinah."
+            },
+
+            // CHAPTER VIII: TIBA DI RUMAH
+            {
+                id: "p47_2",
+                page: 47,
+                chapter: "VIII. DO'A TIBA DI RUMAH / KAMPUNG HALAMAN",
+                category: "Pulang",
+                title: "VIII. Do'a Tiba Di Rumah / Kampung Halaman",
+                arabic: "الْحَمْدُ لِلَّهِ الَّذِي نَصَرَنِي بِقَضَاءِ نُسُكِي وَحَفِظَنِي مِنْ وَعْثَاءِ السَّفَرِ حَتَّى أَعُودَ إِلَى أَهْلِي اللَّهُمَّ بَارِكْ لِي فِي حَيَاتِي بَعْدَ الْحَجِّ وَاجْعَلْنِي مِنَ الصَّالِحِينَ.",
+                notes: "Halaman 47-48. Dibaca setelah shalat sunnah 2 rakaat tiba kembali di rumah."
             }
-            return "";
-        }
+        ];
 
-        // Read/Pull lessons from Cloud sheets or Local Fallback
-        async function loadAllLessons() {
-            const url = getApiUrl();
-            const syncIndicator = document.getElementById('sync-indicator');
+        let activeCategory = "ALL";
+        let activePage = "ALL";
+        let searchQuery = "";
+        let fontSizePx = 24
+        let showBookmarksOnly = false;
+        let viewMode = "cards"; // 'cards' or 'pages'
+        let bookmarks = JSON.parse(localStorage.getItem('kbihu_hajj_bookmarks') || '[]');
 
-            if (!url) {
-                // If no cloud URL is set, fall back to localStorage (clean slate initially, no samples)
-                syncIndicator.classList.add('hidden');
-                const storedLocal = localStorage.getItem('LOCAL_LESSONS_DATA_V2');
-                if (storedLocal) {
-                    lessons = JSON.parse(storedLocal);
-                } else {
-                    lessons = []; // Clean start with no samples
-                    localStorage.setItem('LOCAL_LESSONS_DATA_V2', JSON.stringify(lessons));
-                }
-                renderDashboard();
-                renderAdminPanel();
-                return;
+        // Tasbih state
+        let tasbihCount = 0;
+        let tasbihMax = 7;
+        let tasbihModeName = "Tawaf";
+
+        // Categories list
+        const CATEGORIES = [
+            { id: "ALL", label: "Semua Kategori", icon: "fa-layer-group" },
+            { id: "Perjalanan", label: "Perjalanan", icon: "fa-plane-departure" },
+            { id: "Niat & Ihram", label: "Niat & Ihram", icon: "fa-shirt" },
+            { id: "Talbiyah", label: "Talbiyah", icon: "fa-bullhorn" },
+            { id: "Tawaf", label: "Doa Tawaf", icon: "fa-kaaba" },
+            { id: "Sa'i", label: "Doa Sa'i", icon: "fa-person-walking" },
+            { id: "Tahalul", label: "Tahalul", icon: "fa-scissors" },
+            { id: "Arafah & Wukuf", label: "Arafah & Wukuf", icon: "fa-mountain-sun" },
+            { id: "Muzdalifah & Mina", label: "Muzdalifah & Mina", icon: "fa-campground" },
+            { id: "Tawaf Wada'", label: "Tawaf Wada'", icon: "fa-hand-wave" },
+            { id: "Ziarah Madinah", label: "Ziarah Madinah", icon: "fa-mosque" },
+            { id: "Pulang", label: "Tiba Di Rumah", icon: "fa-house-chimney" }
+        ];
+
+        window.onload = function() {
+            renderCategoryChips();
+            populatePageSelect();
+            updateBookmarkBadge();
+            renderPrayers();
+
+            // Check system dark theme
+            if (window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches) {
+                document.documentElement.classList.add('dark');
+                document.getElementById('themeIcon').className = "fa-solid fa-sun";
             }
+        };
 
-            try {
-                syncIndicator.classList.remove('hidden');
-                const response = await fetch(`${url}?action=read`);
-                const data = await response.json();
-                if (data && data.status === "success") {
-                    lessons = data.data;
-                    renderDashboard();
-                    renderAdminPanel();
-                } else {
-                    throw new Error("Format cloud data tidak valid");
-                }
-            } catch (error) {
-                console.error("Sheets connection failed:", error);
-                showToast("Koneksi cloud gagal. Menggunakan database lokal sementara.", "error");
-                const storedLocal = localStorage.getItem('LOCAL_LESSONS_DATA_V2') || "[]";
-                lessons = JSON.parse(storedLocal);
-                renderDashboard();
-                renderAdminPanel();
+        function renderCategoryChips() {
+            const container = document.getElementById('categoryContainer');
+            container.innerHTML = CATEGORIES.map(cat => {
+                const isActive = activeCategory === cat.id;
+                const activeClasses = isActive 
+                    ? "bg-amber-400 text-emerald-950 font-bold shadow-md scale-105" 
+                    : "bg-emerald-950/80 hover:bg-emerald-800 text-emerald-100 border border-emerald-700/60 font-medium";
+                
+                return `
+                    <button onclick="selectCategory('${cat.id}')" 
+                            class="px-3.5 py-1.5 rounded-xl text-xs sm:text-sm whitespace-nowrap transition-all duration-150 flex items-center gap-1.5 ${activeClasses}">
+                        <i class="fa-solid ${cat.icon}"></i>
+                        <span>${cat.label}</span>
+                    </button>
+                `;
+            }).join('');
+        }
+
+        function populatePageSelect() {
+            const select = document.getElementById('pageSelect');
+            for (let i = 1; i <= 48; i++) {
+                const opt = document.createElement('option');
+                opt.value = i;
+                opt.textContent = `Halaman ${i}`;
+                select.appendChild(opt);
             }
         }
 
-        // Otorisasi Admin login controller
-        function openLoginModal() {
-            document.getElementById('login-modal').classList.remove('hidden');
-            document.getElementById('login-username').focus();
-        }
+        function getFilteredPrayers() {
+            return PRAYER_DATABASE.filter(item => {
+                // Category match
+                const matchCategory = (activeCategory === "ALL") || (item.category === activeCategory);
+                
+                // Page match
+                const matchPage = (activePage === "ALL") || (item.page === parseInt(activePage));
+                
+                // Bookmark match
+                const matchBookmark = !showBookmarksOnly || bookmarks.includes(item.id);
 
-        function closeLoginModal() {
-            document.getElementById('login-modal').classList.add('hidden');
-            document.getElementById('login-error').classList.add('hidden');
-            document.getElementById('login-username').value = "";
-            document.getElementById('login-password').value = "";
-        }
+                // Search query match
+                const q = searchQuery.toLowerCase().trim();
+                const matchSearch = !q || 
+                    item.title.toLowerCase().includes(q) || 
+                    item.chapter.toLowerCase().includes(q) || 
+                    item.arabic.includes(q) || 
+                    item.notes.toLowerCase().includes(q) ||
+                    `halaman ${item.page}`.includes(q);
 
-        function attemptLogin() {
-            const userIn = document.getElementById('login-username').value.trim();
-            const passIn = document.getElementById('login-password').value;
-            const errorBanner = document.getElementById('login-error');
-
-            if (userIn === "indra" && passIn === "kuduindra") {
-                closeLoginModal();
-                showAdminPanel();
-            } else {
-                errorBanner.classList.remove('hidden');
-            }
-        }
-
-        function showAdminPanel() {
-            document.getElementById('admin-panel').classList.remove('hidden');
-            document.body.classList.add('overflow-hidden');
-            renderAdminPanel();
-        }
-
-        function logoutAdmin() {
-            document.getElementById('admin-panel').classList.add('hidden');
-            document.body.classList.remove('overflow-hidden');
-            loadAllLessons(); 
-        }
-
-        // Filtering & Sorting Visual UI Renders
-        function setFilterClass(className) {
-            currentFilterClass = className;
-            const classes = ["ALL", "X", "XI", "XII"];
-            classes.forEach(c => {
-                const btn = document.getElementById(`tab-${c}`);
-                if (c === className) {
-                    btn.className = "whitespace-nowrap px-6 py-3.5 rounded-xl text-sm font-bold transition-all duration-300 bg-white text-luxury-charcoal shadow-sm border border-cream-300";
-                } else {
-                    btn.className = "whitespace-nowrap px-6 py-3.5 rounded-xl text-sm font-bold transition-all duration-300 text-luxury-stone hover:bg-white/40";
-                }
+                return matchCategory && matchPage && matchBookmark && matchSearch;
             });
-            renderDashboard();
         }
 
-        function renderDashboard() {
-            const grid = document.getElementById('lessons-grid');
-            const noItems = document.getElementById('no-items');
-            const searchVal = document.getElementById('search-input').value.toLowerCase().trim();
+        function renderPrayers() {
+            const grid = document.getElementById('prayerCardsGrid');
+            const emptyState = document.getElementById('emptyState');
+            const filtered = getFilteredPrayers();
 
-            grid.innerHTML = "";
-
-            const filtered = lessons.filter(l => {
-                const matchesClass = (currentFilterClass === "ALL" || l.class.toString().toUpperCase().trim() === currentFilterClass);
-                const matchesSearch = l.name.toLowerCase().includes(searchVal);
-                return matchesClass && matchesSearch;
-            });
+            document.getElementById('prayerCountBadge').innerText = filtered.length;
 
             if (filtered.length === 0) {
-                grid.classList.add('hidden');
-                noItems.classList.remove('hidden');
+                grid.innerHTML = "";
+                emptyState.classList.remove('hidden');
                 return;
+            } else {
+                emptyState.classList.add('hidden');
             }
 
-            grid.classList.remove('hidden');
-            noItems.classList.add('hidden');
+            if (viewMode === 'cards') {
+                grid.className = "grid grid-cols-1 gap-6";
+                grid.innerHTML = filtered.map(item => createPrayerCardHTML(item)).join('');
+            } else {
+                // Page view mode grouping by Page Number
+                grid.className = "space-y-8";
+                const groupedByPage = {};
+                filtered.forEach(p => {
+                    if (!groupedByPage[p.page]) groupedByPage[p.page] = [];
+                    groupedByPage[p.page].push(p);
+                });
 
-            filtered.forEach(lesson => {
-                const bannerImg = (lesson.image && lesson.image.trim() !== "") ? lesson.image : defaultImagePlaceholder;
-                const card = document.createElement('div');
-                card.className = "bg-white border border-cream-200 rounded-3xl overflow-hidden shadow-sm transition-all duration-300 hover:-translate-y-1.5 group pastel-glow-hover flex flex-col justify-between";
-
-                card.innerHTML = `
-                    <div>
-                        <!-- Image Container -->
-                        <div class="h-48 relative overflow-hidden bg-cream-100">
-                            <img src="${bannerImg}" alt="${lesson.name}" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" onerror="this.onerror=null; this.src='${defaultImagePlaceholder}'">
-                            <div class="absolute top-4 left-4">
-                                <span class="bg-white/90 backdrop-blur-sm text-luxury-darkGold font-bold px-3.5 py-1.5 rounded-full text-[10px] shadow-sm uppercase tracking-wider border border-cream-200">
-                                    Kelas ${lesson.class}
+                grid.innerHTML = Object.keys(groupedByPage).map(pageNum => {
+                    const pageItems = groupedByPage[pageNum];
+                    return `
+                        <div class="bg-white dark:bg-slate-800/90 rounded-2xl p-5 border-2 border-emerald-600/30 shadow-md">
+                            <div class="flex items-center justify-between pb-3 mb-4 border-b border-emerald-100 dark:border-slate-700">
+                                <span class="bg-emerald-800 text-amber-300 font-bold px-3 py-1 rounded-lg text-xs tracking-wider">
+                                    <i class="fa-solid fa-file-lines mr-1"></i>HALAMAN BUKU MANASIK | PAGE ${pageNum}
                                 </span>
+                                <span class="text-xs text-slate-500 font-medium">KBIHU ISLAMIC CENTRE</span>
+                            </div>
+                            <div class="space-y-6">
+                                ${pageItems.map(item => createPrayerCardHTML(item, true)).join('')}
                             </div>
                         </div>
+                    `;
+                }).join('');
+            }
+        }
 
-                        <!-- Card info content -->
-                        <div class="p-6 space-y-2">
-                            <span class="text-[10px] text-luxury-gold font-extrabold uppercase tracking-widest block">English Subject</span>
-                            <h4 class="text-base font-bold text-luxury-charcoal font-serif leading-snug group-hover:text-luxury-darkGold transition-colors line-clamp-2">
-                                ${lesson.name}
-                            </h4>
+        function createPrayerCardHTML(item, isEmbedded = false) {
+            const isBookmarked = bookmarks.includes(item.id);
+            const bookmarkIconClass = isBookmarked ? "fa-solid text-amber-500" : "fa-regular text-slate-400 hover:text-amber-500";
+
+            return `
+                <div id="card_${item.id}" class="bg-white dark:bg-slate-800 rounded-2xl shadow-sm hover:shadow-md border border-slate-200 dark:border-slate-700/80 p-5 sm:p-6 transition-all duration-200">
+                    
+                    <!-- Header Badges -->
+                    <div class="flex flex-wrap items-center justify-between gap-2 mb-3">
+                        <div class="flex items-center gap-2 flex-wrap">
+                            <span class="bg-emerald-100 dark:bg-emerald-950 text-emerald-800 dark:text-emerald-300 font-semibold px-2.5 py-0.5 rounded-md text-xs">
+                                ${item.category}
+                            </span>
+                            <span class="bg-amber-100 dark:bg-amber-950/80 text-amber-900 dark:text-amber-300 font-semibold px-2.5 py-0.5 rounded-md text-xs border border-amber-300/40">
+                                Hal. ${item.page}
+                            </span>
+                        </div>
+
+                        <!-- Actions (Bookmark, Speech, Copy) -->
+                        <div class="flex items-center gap-2">
+                            <button onclick="readArabicAudio('${item.id}')" title="Dengarkan Audio Teks" class="p-1.5 text-slate-500 hover:text-emerald-600 rounded-lg transition">
+                                <i class="fa-solid fa-volume-high text-sm"></i>
+                            </button>
+                            <button onclick="copyPrayerText('${item.id}')" title="Salin Doa" class="p-1.5 text-slate-500 hover:text-emerald-600 rounded-lg transition">
+                                <i class="fa-solid fa-copy text-sm"></i>
+                            </button>
+                            <button onclick="toggleBookmark('${item.id}')" title="Simpan Favorit" class="p-1.5 rounded-lg transition">
+                                <i class="${bookmarkIconClass} fa-bookmark text-base"></i>
+                            </button>
                         </div>
                     </div>
 
-                    <!-- CTA action button -->
-                    <div class="p-6 pt-0">
-                        <a href="${lesson.link}" target="_blank" class="w-full bg-cream-100 hover:bg-[#2F4F4F] border border-cream-300 hover:border-[#2F4F4F] text-luxury-charcoal hover:text-white text-xs font-bold py-3.5 px-4 rounded-xl shadow-sm transition-all flex items-center justify-center space-x-2">
-                            <i class="fa-solid fa-circle-play text-base"></i>
-                            <span>Mulai Pembelajaran</span>
-                        </a>
+                    <!-- Title & Chapter -->
+                    <h3 class="text-base sm:text-lg font-bold text-slate-800 dark:text-slate-100 mb-1 leading-snug">
+                        ${item.title}
+                    </h3>
+                    <p class="text-xs text-slate-400 dark:text-slate-500 mb-4 font-medium">
+                        ${item.chapter}
+                    </p>
+
+                    <!-- Arabic Box -->
+                    <div class="bg-slate-50 dark:bg-slate-900/90 rounded-2xl p-4 sm:p-6 border border-slate-200/80 dark:border-slate-700/60 mb-3 shadow-inner">
+                        <p id="arabic_${item.id}" class="font-arabic text-slate-900 dark:text-amber-100 tracking-wide text-right" style="font-size: ${fontSizePx}px">
+                            ${item.arabic.replace(/\n/g, '<br>')}
+                        </p>
                     </div>
-                `;
-                grid.appendChild(card);
-            });
-        }
 
-        function renderAdminPanel() {
-            const tableBody = document.getElementById('admin-table-body');
-            const noData = document.getElementById('admin-no-data');
-            const counter = document.getElementById('admin-counter');
-
-            tableBody.innerHTML = "";
-            counter.innerText = `Total: ${lessons.length} Materi`;
-
-            if (lessons.length === 0) {
-                noData.classList.remove('hidden');
-                return;
-            }
-
-            noData.classList.add('hidden');
-
-            lessons.forEach(l => {
-                const tr = document.createElement('tr');
-                tr.className = "border-b border-cream-200 hover:bg-cream-50 transition-colors";
-
-                tr.innerHTML = `
-                    <td class="py-4 px-4 flex items-center space-x-4">
-                        <div class="w-12 h-12 rounded-xl overflow-hidden bg-cream-100 shrink-0 border border-cream-200">
-                            <img src="${l.image || defaultImagePlaceholder}" class="w-full h-full object-cover" onerror="this.onerror=null; this.src='${defaultImagePlaceholder}'">
+                    <!-- Notes / Instructions -->
+                    ${item.notes ? `
+                        <div class="flex items-start gap-2 text-xs text-slate-600 dark:text-slate-400 bg-amber-50/60 dark:bg-slate-900/50 p-2.5 rounded-xl border border-amber-200/50 dark:border-slate-700">
+                            <i class="fa-solid fa-circle-info text-amber-600 dark:text-amber-400 mt-0.5"></i>
+                            <span>${item.notes}</span>
                         </div>
-                        <div>
-                            <p class="font-bold text-luxury-charcoal font-serif text-sm">${l.name}</p>
-                            <a href="${l.link}" target="_blank" class="text-[10px] text-luxury-darkGold hover:underline font-bold flex items-center space-x-1 mt-0.5">
-                                <i class="fa-solid fa-link"></i>
-                                <span>Tinjau Sumber Pembelajaran</span>
-                            </a>
-                        </div>
-                    </td>
-                    <td class="py-4 px-4 text-center">
-                        <span class="bg-cream-100 text-luxury-charcoal text-[10px] font-extrabold px-3 py-1.5 rounded-full border border-cream-200">
-                            Kelas ${l.class}
-                        </span>
-                    </td>
-                    <td class="py-4 px-4 text-right">
-                        <button onclick="deleteLesson(${l.id})" class="text-rose-700 hover:text-white bg-rose-50 hover:bg-rose-700 border border-rose-100 p-2.5 rounded-xl transition-all shadow-sm" title="Hapus Modul">
-                            <i class="fa-solid fa-trash-can"></i>
-                        </button>
-                    </td>
-                `;
-                tableBody.appendChild(tr);
-            });
+                    ` : ''}
+                </div>
+            `;
         }
 
-        // Insert Manual Lesson Logic
-        async function saveManualLesson() {
-            const name = document.getElementById('input-title').value.trim();
-            const image = document.getElementById('input-image').value.trim();
-            const link = document.getElementById('input-link').value.trim();
-            const cls = document.getElementById('input-class').value;
+        function selectCategory(catId) {
+            activeCategory = catId;
+            showBookmarksOnly = false;
+            updateBookmarkButtonState();
+            renderCategoryChips();
+            renderPrayers();
+            updateActiveFilterText();
+        }
 
-            if (name === "" || link === "") {
-                showToast("Lengkapi judul materi dan link pembelajaran!", "error");
-                return;
-            }
+        function filterByPage(pageVal) {
+            activePage = pageVal;
+            renderPrayers();
+            updateActiveFilterText();
+        }
 
-            const newId = lessons.length > 0 ? Math.max(...lessons.map(l => Number(l.id) || 0)) + 1 : 1;
-            const newLesson = { id: newId, name, image, link, class: cls };
-
-            const url = getApiUrl();
-            if (!url) {
-                lessons.push(newLesson);
-                localStorage.setItem('LOCAL_LESSONS_DATA_V2', JSON.stringify(lessons));
-                renderAdminPanel();
-                renderDashboard();
-                showToast("Modul berhasil disimpan dalam basis data lokal sementara!", "success");
+        function handleSearch() {
+            searchQuery = document.getElementById('searchInput').value;
+            const btnClear = document.getElementById('btnClearSearch');
+            if (searchQuery.trim().length > 0) {
+                btnClear.classList.remove('hidden');
             } else {
-                showToast("Mengirimkan modul ke Google Sheets...", "success");
-                try {
-                    const response = await fetch(`${url}?action=create`, {
-                        method: "POST",
-                        body: JSON.stringify(newLesson)
-                    });
-                    const res = await response.json();
-                    if (res.status === "success") {
-                        showToast("Modul berhasil diunggah permanen ke Google Sheets!", "success");
-                        loadAllLessons();
-                    } else {
-                        showToast("Unggah Google Sheets gagal. Periksa Script Apps.", "error");
-                    }
-                } catch (error) {
-                    showToast("Sambungan Cloud bermasalah. Menyimpan lokal.", "error");
-                }
+                btnClear.classList.add('hidden');
             }
-
-            // Reset Fields
-            document.getElementById('input-title').value = "";
-            document.getElementById('input-image').value = "";
-            document.getElementById('input-link').value = "";
+            renderPrayers();
+            updateActiveFilterText();
         }
 
-        // Delete Course Operation
-        async function deleteLesson(id) {
-            const url = getApiUrl();
-            if (!url) {
-                lessons = lessons.filter(l => l.id !== id);
-                localStorage.setItem('LOCAL_LESSONS_DATA_V2', JSON.stringify(lessons));
-                renderAdminPanel();
-                renderDashboard();
-                showToast("Modul berhasil terhapus dari basis data lokal!", "success");
+        function clearSearch() {
+            document.getElementById('searchInput').value = "";
+            searchQuery = "";
+            document.getElementById('btnClearSearch').classList.add('hidden');
+            renderPrayers();
+            updateActiveFilterText();
+        }
+
+        function changeFontSize(delta) {
+            fontSizePx = Math.min(Math.max(fontSizePx + delta, 16), 40);
+            document.getElementById('fontSizeLabel').innerText = `${fontSizePx}px`;
+            
+            // Update all rendered arabic elements dynamically
+            const arabicElems = document.querySelectorAll('.font-arabic');
+            arabicElems.forEach(el => el.style.fontSize = `${fontSizePx}px`);
+        }
+
+        function setViewMode(mode) {
+            viewMode = mode;
+            const btnCards = document.getElementById('btnViewCards');
+            const btnPages = document.getElementById('btnViewPages');
+
+            if (mode === 'cards') {
+                btnCards.className = "px-3 py-1.5 rounded-lg text-xs font-semibold bg-amber-500 text-emerald-950 transition";
+                btnPages.className = "px-3 py-1.5 rounded-lg text-xs font-semibold text-emerald-200 hover:text-white transition";
             } else {
-                showToast("Menghapus baris dari Google Sheets...", "success");
-                try {
-                    const response = await fetch(`${url}?action=delete`, {
-                        method: "POST",
-                        body: JSON.stringify({ id: id })
-                    });
-                    const res = await response.json();
-                    if (res.status === "success") {
-                        showToast("Modul berhasil dihapus secara permanen dari Sheets!", "success");
-                        loadAllLessons();
-                    } else {
-                        showToast("Penghapusan gagal pada sisi cloud server.", "error");
-                    }
-                } catch (error) {
-                    showToast("Kegagalan Cloud saat proses penghapusan data.", "error");
-                }
+                btnPages.className = "px-3 py-1.5 rounded-lg text-xs font-semibold bg-amber-500 text-emerald-950 transition";
+                btnCards.className = "px-3 py-1.5 rounded-lg text-xs font-semibold text-emerald-200 hover:text-white transition";
+            }
+            renderPrayers();
+        }
+
+        function toggleBookmark(id) {
+            const idx = bookmarks.indexOf(id);
+            if (idx > -1) {
+                bookmarks.splice(idx, 1);
+            } else {
+                bookmarks.push(id);
+            }
+            localStorage.setItem('kbihu_hajj_bookmarks', JSON.stringify(bookmarks));
+            updateBookmarkBadge();
+            renderPrayers();
+        }
+
+        function toggleBookmarksOnly() {
+            showBookmarksOnly = !showBookmarksOnly;
+            updateBookmarkButtonState();
+            renderPrayers();
+            updateActiveFilterText();
+        }
+
+        function updateBookmarkButtonState() {
+            const btn = document.getElementById('btnBookmarkToggle');
+            if (showBookmarksOnly) {
+                btn.className = "p-2 rounded-lg bg-amber-500 text-emerald-950 font-bold transition flex items-center gap-1 text-xs sm:text-sm border border-amber-300 shadow";
+            } else {
+                btn.className = "p-2 rounded-lg bg-emerald-700/50 hover:bg-emerald-700 text-amber-300 transition flex items-center gap-1 text-xs sm:text-sm font-medium border border-emerald-600";
             }
         }
 
-        // Excel file generator & downloader
-        function downloadExcelTemplate() {
-            const sampleData = [
-                {
-                    "ID (Biarkan Urut / Kosong)": 1,
-                    "Nama Mata Pelajaran": "Expressing Gratitude and Appreciation Positively",
-                    "Link Gambar (URL)": "https://images.unsplash.com/photo-1512486130939-2c4f79935e4f?q=80&w=600",
-                    "Link Pembelajaran (URL)": "https://www.youtube.com/watch?v=XWcW9t6W_U8",
-                    "Kelas (Pilih: X, XI, atau XII)": "X"
-                },
-                {
-                    "ID (Biarkan Urut / Kosong)": 2,
-                    "Nama Mata Pelajaran": "Analytical Exposition Essay Writing and Arguments",
-                    "Link Gambar (URL)": "",
-                    "Link Pembelajaran (URL)": "https://www.youtube.com/watch?v=Fie6-l9p9j4",
-                    "Kelas (Pilih: X, XI, atau XII)": "XI"
-                }
-            ];
-
-            const worksheet = XLSX.utils.json_to_sheet(sampleData);
-            const workbook = XLSX.utils.book_new();
-            XLSX.utils.book_append_sheet(workbook, worksheet, "Syllabus");
-            XLSX.writeFile(workbook, "Syllabus_English_Template_MAIC.xlsx");
-            showToast("Templat formulir Excel berhasil diunduh!", "success");
+        function updateBookmarkBadge() {
+            document.getElementById('bookmarkBadge').innerText = bookmarks.length;
         }
 
-        // Excel upload & parser
-        function handleExcelUpload(event) {
-            const file = event.target.files[0];
-            if (!file) return;
+        function updateActiveFilterText() {
+            const txt = [];
+            if (activeCategory !== 'ALL') txt.push(`Kategori: ${activeCategory}`);
+            if (activePage !== 'ALL') txt.push(`Halaman: ${activePage}`);
+            if (showBookmarksOnly) txt.push(`Hanya Favorit`);
+            if (searchQuery) txt.push(`Cari: "${searchQuery}"`);
 
-            const reader = new FileReader();
-            reader.onload = async function(e) {
-                try {
-                    const data = new Uint8Array(e.target.result);
-                    const workbook = XLSX.read(data, { type: 'array' });
-                    const sheetName = workbook.SheetNames[0];
-                    const jsonData = XLSX.utils.sheet_to_json(workbook.Sheets[sheetName]);
-
-                    if (jsonData.length === 0) {
-                        showToast("Berkas unggah Excel tidak memiliki baris data!", "error");
-                        return;
-                    }
-
-                    showToast("Sedang mengurai file excel...", "success");
-
-                    let lastId = lessons.length > 0 ? Math.max(...lessons.map(l => Number(l.id) || 0)) : 0;
-                    const url = getApiUrl();
-                    let importedLessons = [];
-
-                    jsonData.forEach(row => {
-                        const rawName = row["Nama Mata Pelajaran"];
-                        const rawImg = row["Link Gambar (URL)"] || "";
-                        const rawLink = row["Link Pembelajaran (URL)"];
-                        let rawClass = row["Kelas (Pilih: X, XI, atau XII)"] || "X";
-
-                        rawClass = rawClass.toString().toUpperCase().trim();
-                        if (!["X", "XI", "XII"].includes(rawClass)) {
-                            rawClass = "X";
-                        }
-
-                        if (rawName && rawLink) {
-                            lastId++;
-                            importedLessons.push({
-                                id: lastId,
-                                name: rawName.toString().trim(),
-                                image: rawImg.toString().trim(),
-                                link: rawLink.toString().trim(),
-                                class: rawClass
-                            });
-                        }
-                    });
-
-                    if (importedLessons.length === 0) {
-                        showToast("Format kolom Excel tidak sesuai template!", "error");
-                        return;
-                    }
-
-                    if (!url) {
-                        lessons = [...lessons, ...importedLessons];
-                        localStorage.setItem('LOCAL_LESSONS_DATA_V2', JSON.stringify(lessons));
-                        renderAdminPanel();
-                        renderDashboard();
-                        showToast(`Selesai! ${importedLessons.length} materi ditambahkan secara lokal.`, "success");
-                    } else {
-                        let successCount = 0;
-                        for (let lesson of importedLessons) {
-                            try {
-                                await fetch(`${url}?action=create`, {
-                                    method: "POST",
-                                    body: JSON.stringify(lesson)
-                                });
-                                successCount++;
-                            } catch (err) {
-                                console.error("Cloud insert issue:", lesson, err);
-                            }
-                        }
-                        showToast(`Selesai! ${successCount} dari ${importedLessons.length} item tersinkronisasi ke Google Sheets.`, "success");
-                        loadAllLessons();
-                    }
-
-                } catch (err) {
-                    console.error(err);
-                    showToast("Kesalahan saat mengurai file berkas Excel!", "error");
-                }
-                
-                document.getElementById('excel-file-input').value = "";
-            };
-            reader.readAsArrayBuffer(file);
+            document.getElementById('activeFilterText').innerText = txt.length > 0 ? `(${txt.join(' • ')})` : '';
         }
 
-        // Custom Toast Box
-        function showToast(message, type = "success") {
-            const existingToast = document.getElementById('app-toast');
-            if (existingToast) existingToast.remove();
+        function resetFilters() {
+            activeCategory = "ALL";
+            activePage = "ALL";
+            searchQuery = "";
+            showBookmarksOnly = false;
+            document.getElementById('searchInput').value = "";
+            document.getElementById('pageSelect').value = "ALL";
+            document.getElementById('btnClearSearch').classList.add('hidden');
+            updateBookmarkButtonState();
+            renderCategoryChips();
+            renderPrayers();
+            updateActiveFilterText();
+        }
+
+        function copyPrayerText(id) {
+            const item = PRAYER_DATABASE.find(p => p.id === id);
+            if (!item) return;
+
+            const fullText = `${item.title}\n${item.chapter}\n(Halaman ${item.page})\n\n${item.arabic}\n\nKBIHU ISLAMIC CENTRE CIREBON`;
+            
+            // Clipboard copy fallbacks
+            const textarea = document.createElement('textarea');
+            textarea.value = fullText;
+            document.body.appendChild(textarea);
+            textarea.select();
+            document.execCommand('copy');
+            document.body.removeChild(textarea);
+
+            showToastNotification("Teks doa berhasil disalin!");
+        }
+
+        function readArabicAudio(id) {
+            const item = PRAYER_DATABASE.find(p => p.id === id);
+            if (!item) return;
+
+            if ('speechSynthesis' in window) {
+                window.speechSynthesis.cancel(); // stop current audio if any
+                const utterance = new SpeechSynthesisUtterance(item.arabic);
+                utterance.lang = 'ar-SA';
+                utterance.rate = 0.85; // slower tempo for clearer prayer recitation
+                window.speechSynthesis.speak(utterance);
+                showToastNotification("Memutar Audio Doa Arab...");
+            } else {
+                showToastNotification("Browser Anda tidak mendukung Web Speech Audio.");
+            }
+        }
+
+        function showToastNotification(msg) {
+            const existing = document.getElementById('toastMsg');
+            if (existing) existing.remove();
 
             const toast = document.createElement('div');
-            toast.id = "app-toast";
-            
-            const bgClass = type === "success" ? "bg-cream-100 border-luxury-gold text-luxury-charcoal" : "bg-rose-50 border-rose-200 text-rose-800";
-            const icon = type === "success" ? '<i class="fa-solid fa-circle-check text-luxury-gold text-base"></i>' : '<i class="fa-solid fa-triangle-exclamation text-rose-600 text-base"></i>';
-
-            toast.className = `fixed bottom-8 left-1/2 transform -translate-x-1/2 z-50 px-6 py-4 rounded-2xl border text-xs font-bold shadow-xl flex items-center space-x-3 transition-all ${bgClass}`;
-            toast.innerHTML = `${icon} <span>${message}</span>`;
-
+            toast.id = 'toastMsg';
+            toast.className = "fixed bottom-6 right-6 bg-slate-900 text-amber-300 font-semibold text-xs sm:text-sm px-4 py-2.5 rounded-xl shadow-2xl border border-emerald-500 z-50 flex items-center gap-2 animate-bounce";
+            toast.innerHTML = `<i class="fa-solid fa-circle-check text-emerald-400"></i> ${msg}`;
             document.body.appendChild(toast);
 
             setTimeout(() => {
-                toast.classList.add('opacity-0');
-                setTimeout(() => toast.remove(), 500);
-            }, 4000);
+                if (toast) toast.remove();
+            }, 3000);
         }
 
-        // Kickstart visual execution
-        window.onload = function() {
-            loadAllLessons();
+        function openTasbihModal() {
+            document.getElementById('tasbihModal').classList.remove('hidden');
+        }
+
+        function closeTasbihModal() {
+            document.getElementById('tasbihModal').classList.add('hidden');
+        }
+
+        function setTasbihTarget(max, modeName) {
+            tasbihMax = max;
+            tasbihModeName = modeName;
+            tasbihCount = 0;
+            document.getElementById('tasbihMax').innerText = max;
+            document.getElementById('tasbihCount').innerText = tasbihCount;
+            document.getElementById('tasbihModeTitle').innerText = `Mode: ${modeName} (${max} Putaran/Kali)`;
+            document.getElementById('tasbihCompletedBadge').classList.add('hidden');
+        }
+
+        function incrementTasbih() {
+            if (tasbihCount < tasbihMax) {
+                tasbihCount++;
+                document.getElementById('tasbihCount').innerText = tasbihCount;
+                
+                // Audio feedback click effect
+                try {
+                    const ctx = new (window.AudioContext || window.webkitAudioContext)();
+                    const osc = ctx.createOscillator();
+                    osc.type = 'sine';
+                    osc.frequency.value = 600;
+                    osc.connect(ctx.destination);
+                    osc.start();
+                    osc.stop(ctx.currentTime + 0.05);
+                } catch(e) {}
+
+                if (tasbihCount === tasbihMax) {
+                    document.getElementById('tasbihCompletedBadge').classList.remove('hidden');
+                    showToastNotification(`Selamat! Hitungan ${tasbihModeName} (${tasbihMax}x) telah selesai.`);
+                }
+            }
+        }
+
+        function resetTasbih() {
+            tasbihCount = 0;
+            document.getElementById('tasbihCount').innerText = 0;
+            document.getElementById('tasbihCompletedBadge').classList.add('hidden');
+        }
+
+        function toggleDarkMode() {
+            const isDark = document.documentElement.classList.toggle('dark');
+            const icon = document.getElementById('themeIcon');
+            if (isDark) {
+                icon.className = "fa-solid fa-sun";
+            } else {
+                icon.className = "fa-solid fa-moon";
+            }
         }
     </script>
+<script>
+(function(){
+const K='kbihu_theme',root=document.documentElement;
+function paint(){const d=root.classList.contains('dark');
+ document.getElementById('themeIcon').className='fa-solid '+(d?'fa-sun':'fa-moon');
+ document.getElementById('mode').textContent=d?'Mode terang':'Mode gelap';}
+const base=window.toggleDarkMode;
+window.toggleDarkMode=function(){base();try{localStorage.setItem(K,root.classList.contains('dark')?'dark':'light')}catch(e){}paint()};
+const side=document.getElementById('side'),chips=document.getElementById('categoryContainer'),home=chips.parentNode,mq=matchMedia('(min-width:1024px)');
+function place(){mq.matches?side.insertBefore(chips,document.getElementById('mode')):home.appendChild(chips)}
+mq.addEventListener('change',place);place();
+function stats(){const n=bookmarks.length,t=PRAYER_DATABASE.length;
+ document.getElementById('total').textContent=t;
+ document.getElementById('fav').textContent=n;
+ document.getElementById('ring').style.setProperty('--p',(n/t*100)+'%');}
+const badge=window.updateBookmarkBadge;
+window.updateBookmarkBadge=function(){badge();stats()};
+const init=window.onload;
+window.onload=function(){init&&init();let v;try{v=localStorage.getItem(K)}catch(e){}
+ if(v)root.classList.toggle('dark',v==='dark');paint();stats()};
+})();
+</script>
 </body>
-</html>
+</html>```
