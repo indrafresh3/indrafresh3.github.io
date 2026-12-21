@@ -2,6 +2,7 @@
 <html lang="id" class="scroll-smooth">
 <head>
     <meta charset="UTF-8">
+    <meta name="referrer" content="no-referrer">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Kumpulan Doa - Doa Manasik Haji KBIHU ISLAMIC CENTRE</title>
     
@@ -1312,6 +1313,35 @@ window.updateBookmarkBadge=function(){badge();stats()};
 const init=window.onload;
 window.onload=function(){init&&init();let v;try{v=localStorage.getItem(K)}catch(e){}
  if(v)root.classList.toggle('dark',v==='dark');paint();stats()};
+})();
+</script>
+<script>
+(function(){
+const synth=window.speechSynthesis;
+if(synth)synth.getVoices();
+let player=null,now=null;
+function parts(t){const out=[];let c='';
+ t.split(/\s+/).forEach(w=>{if((c+' '+w).length>180){out.push(c);c=w}else c=c?c+' '+w:w});
+ if(c)out.push(c);return out}
+function stop(){now=null;if(synth)synth.cancel();if(player){player.pause();player=null}}
+function fail(){now=null;showToastNotification('Suara gagal diputar. Cek internet atau pasang suara Arab di perangkat.')}
+window.readArabicAudio=function(id){
+ const item=PRAYER_DATABASE.find(p=>p.id===id);if(!item)return;
+ if(now===id){stop();showToastNotification('Audio dihentikan');return}
+ stop();now=id;
+ const list=parts(item.arabic),voice=synth&&synth.getVoices().find(v=>/^ar/i.test(v.lang));
+ let i=0;
+ function next(){
+  if(now!==id)return;
+  if(i>=list.length){now=null;return}
+  const text=list[i++];
+  if(voice){const u=new SpeechSynthesisUtterance(text);u.voice=voice;u.lang=voice.lang;u.rate=.85;
+   u.onend=next;u.onerror=()=>{if(now===id)fail()};synth.speak(u)}
+  else{player=new Audio('https://translate.google.com/translate_tts?ie=UTF-8&client=tw-ob&tl=ar&q='+encodeURIComponent(text));
+   player.onended=next;player.play().catch(()=>{if(now===id)fail()})}
+ }
+ showToastNotification('Memutar audio doa. Tekan lagi untuk berhenti.');next();
+};
 })();
 </script>
 </body>
