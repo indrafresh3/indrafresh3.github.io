@@ -13,14 +13,14 @@
                 extend: {
                     colors: {
                         cyber: {
-                            bg: '#0A0E17',         // Deep Space Blue
-                            card: '#121826',       // Tech Slate Gray
-                            cardLight: '#1B2336',  // Highlight Tech Gray
-                            blue: '#3B82F6',       // Neon Blue
-                            cyan: '#06B6D4',       // Neon Cyan
-                            yellow: '#F59E0B',     // Amber Gold Accent
-                            text: '#E2E8F0',       // Light Slate Text
-                            border: '#1E293B'      // Slate Border
+                            bg: 'rgb(var(--c-bg) / <alpha-value>)',         // Deep Space Blue
+                            card: 'rgb(var(--c-card) / <alpha-value>)',       // Tech Slate Gray
+                            cardLight: 'rgb(var(--c-cardLight) / <alpha-value>)',  // Highlight Tech Gray
+                            blue: 'rgb(var(--c-blue) / <alpha-value>)',       // Neon Blue
+                            cyan: 'rgb(var(--c-cyan) / <alpha-value>)',       // Neon Cyan
+                            yellow: 'rgb(var(--c-yellow) / <alpha-value>)',     // Amber Gold Accent
+                            text: 'rgb(var(--c-text) / <alpha-value>)',       // Light Slate Text
+                            border: 'rgb(var(--c-border) / <alpha-value>)'      // Slate Border
                         }
                     }
                 }
@@ -101,6 +101,59 @@
         .no-scrollbar::-webkit-scrollbar { display: none; }
         .no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
     </style>
+<style id="themes">
+:root{--c-bg:10 14 23;--c-card:18 24 38;--c-cardLight:27 35 54;--c-blue:59 130 246;--c-cyan:6 182 212;--c-yellow:245 158 11;--c-text:226 232 240;--c-border:30 41 59;}
+html[data-theme="aurora"]{--c-bg:233 228 248;--c-card:248 246 255;--c-cardLight:230 224 250;--c-blue:79 124 240;--c-cyan:124 92 214;--c-yellow:180 54 143;--c-text:46 39 96;--c-border:213 204 240;--page:linear-gradient(135deg,#d9d0f5,#e8e2fa 45%,#c4e6f8);--side:linear-gradient(180deg,#4b3f8f,#6d5bb5);--radius:18px;}
+html[data-theme="vitality"]{--c-bg:244 251 251;--c-card:255 255 255;--c-cardLight:230 245 245;--c-blue:58 157 191;--c-cyan:31 138 140;--c-yellow:168 107 0;--c-text:36 67 74;--c-border:220 238 238;--page:#f4fbfb;--side:linear-gradient(180deg,#3f9f9e,#3f86b3);--radius:26px;}
+html[data-theme="analysis"]{--c-bg:242 245 252;--c-card:255 255 255;--c-cardLight:233 240 253;--c-blue:106 92 240;--c-cyan:36 118 232;--c-yellow:180 95 6;--c-text:39 50 74;--c-border:225 232 245;--page:#f2f5fc;--side:linear-gradient(180deg,#2f7ff0,#2563d9);--radius:10px;}
+html[data-theme="neon"]{--c-bg:27 22 56;--c-card:39 33 77;--c-cardLight:51 43 98;--c-blue:91 124 250;--c-cyan:180 92 255;--c-yellow:255 158 122;--c-text:237 234 255;--c-border:61 53 112;--page:#1b1638;--side:#211b44;--radius:14px;}
+html[data-theme="pustaka"]{--c-bg:247 240 232;--c-card:255 253 249;--c-cardLight:243 233 223;--c-blue:139 120 201;--c-cyan:184 70 90;--c-yellow:154 98 18;--c-text:74 59 82;--c-border:234 220 205;--page:#f7f0e8;--side:#fffdf9;--radius:22px;}
+html[data-theme="aurora"] body>nav{--c-bg:255 255 255;--c-card:255 255 255;--c-cardLight:255 255 255;--c-blue:255 255 255;--c-cyan:255 255 255;--c-yellow:255 224 138;--c-text:255 255 255;--c-border:255 255 255;}
+html[data-theme="aurora"] body>nav .text-white[class*="from-"]{background:rgba(255,255,255,.2);box-shadow:none}
+html[data-theme="vitality"] body>nav{--c-bg:255 255 255;--c-card:255 255 255;--c-cardLight:255 255 255;--c-blue:255 255 255;--c-cyan:255 255 255;--c-yellow:255 224 138;--c-text:255 255 255;--c-border:255 255 255;}
+html[data-theme="vitality"] body>nav .text-white[class*="from-"]{background:rgba(255,255,255,.2);box-shadow:none}
+html[data-theme="analysis"] body>nav{--c-bg:255 255 255;--c-card:255 255 255;--c-cardLight:255 255 255;--c-blue:255 255 255;--c-cyan:255 255 255;--c-yellow:255 224 138;--c-text:255 255 255;--c-border:255 255 255;}
+html[data-theme="analysis"] body>nav .text-white[class*="from-"]{background:rgba(255,255,255,.2);box-shadow:none}
+
+html[data-theme] body{background:var(--page);background-attachment:fixed;color:rgb(var(--c-text))}
+html[data-theme] body>nav{background:var(--side)}
+html[data-theme] .cyber-card{background:rgb(var(--c-card));border-color:rgb(var(--c-border));border-radius:var(--radius);box-shadow:0 8px 24px rgb(var(--c-cyan)/.10)}
+html[data-theme] .cyber-card::before{height:4px;opacity:1;background:linear-gradient(90deg,rgb(var(--c-blue)),rgb(var(--c-cyan)))}
+html[data-theme] .cyber-card:hover{border-color:rgb(var(--c-cyan))}
+html[data-theme] .glow-cyan,html[data-theme] .glow-yellow{text-shadow:none}
+html[data-theme="aurora"] .cyber-card{background:rgb(255 255 255/.65);backdrop-filter:blur(14px)}
+html[data-theme="pustaka"] .grid>.cyber-card:nth-child(3n+2)::before{background:#8b78c9}
+html[data-theme="pustaka"] .grid>.cyber-card:nth-child(3n)::before{background:#4f9d8f}
+html[data-light] .text-white:not([class*="bg-"]){color:rgb(var(--c-text))}
+html[data-light] h2.bg-clip-text{background:none;color:rgb(var(--c-text))}
+html[data-light] :is(.text-slate-300,.text-slate-400,.text-slate-500){color:rgb(var(--c-text)/.75)}
+html[data-light] .text-slate-700\/60{color:rgb(var(--c-cyan)/.35)}
+@media(min-width:1024px){
+ html[data-theme] body{padding-left:240px}
+ html[data-theme] body>nav{position:fixed;inset:0 auto 0 0;width:240px;border:0;overflow-y:auto}
+ html[data-theme] body>nav>div:first-child{padding:24px 16px}
+ html[data-theme] body>nav>div:first-child>div{flex-direction:column;align-items:stretch;justify-content:flex-start;height:auto;gap:32px}
+ html[data-theme] body>nav>div:first-child>div>div:nth-child(2){flex-direction:column;align-items:stretch;gap:12px}
+ html[data-theme] body>nav>div:first-child>div>div:nth-child(2)>*{margin:0;padding:12px 14px}
+ html[data-theme] body>nav h1{font-size:14px;letter-spacing:.04em}
+}
+#theme-box{position:relative;font-size:13px}
+#theme-box summary{display:flex;align-items:center;justify-content:center;width:48px;height:48px;border-radius:12px;list-style:none;cursor:pointer;background:rgb(var(--c-cyan));color:rgb(var(--c-bg))}
+#theme-box summary::-webkit-details-marker{display:none}
+#theme-list{position:absolute;left:50%;transform:translateX(-50%);bottom:56px;z-index:45;width:220px;padding:8px;border-radius:16px;background:rgb(var(--c-card));border:1px solid rgb(var(--c-border));box-shadow:0 12px 32px #0005}
+#theme-list button{display:flex;align-items:center;gap:10px;width:100%;padding:9px;border-radius:10px;text-align:left;color:rgb(var(--c-text))}
+#theme-list button[aria-pressed="true"]{background:rgb(var(--c-cardLight));font-weight:700}
+#theme-list i{width:22px;height:22px;border-radius:50%;border:2px solid #fff8;flex:none}
+</style>
+<script>
+function setTheme(t){var d=document.documentElement;
+ if(t==='asli')delete d.dataset.theme;else d.dataset.theme=t;
+ d.toggleAttribute('data-light',['aurora','vitality','analysis','pustaka'].indexOf(t)>-1);
+ try{localStorage.setItem('tema',t)}catch(e){}
+ document.querySelectorAll('#theme-list button').forEach(function(b){b.setAttribute('aria-pressed',b.dataset.t===t)})}
+function savedTheme(){try{return localStorage.getItem('tema')||'asli'}catch(e){return 'asli'}}
+setTheme(savedTheme());
+</script>
 </head>
 <body class="min-h-screen flex flex-col selection:bg-cyber-cyan/30 selection:text-white">
 
@@ -365,6 +418,7 @@
             
             <!-- Dedicated social terminal buttons -->
             <div class="flex items-center gap-4">
+                <details id="theme-box"><summary title="Pilih Tema" aria-label="Pilih Tema"><i class="fa-solid fa-palette text-lg"></i></summary><div id="theme-list"><button type="button" data-t="asli" onclick="setTheme('asli')"><i style="background:linear-gradient(135deg,#06B6D4 50%,#0A0E17 50%)"></i>Cyber (asli)</button><button type="button" data-t="aurora" onclick="setTheme('aurora')"><i style="background:linear-gradient(135deg,#6d5bb5 50%,#c4e6f8 50%)"></i>1. Aurora Ungu</button><button type="button" data-t="vitality" onclick="setTheme('vitality')"><i style="background:linear-gradient(135deg,#3f9f9e 50%,#fff 50%)"></i>2. Vitality Toska</button><button type="button" data-t="analysis" onclick="setTheme('analysis')"><i style="background:linear-gradient(135deg,#2476E8 50%,#fff 50%)"></i>3. Analisis Biru</button><button type="button" data-t="neon" onclick="setTheme('neon')"><i style="background:linear-gradient(135deg,#B45CFF 50%,#1B1638 50%)"></i>4. Malam Neon</button><button type="button" data-t="pustaka" onclick="setTheme('pustaka')"><i style="background:linear-gradient(135deg,#B8465A 50%,#F7F0E8 50%)"></i>5. Pustaka Pastel</button></div></details>
                 <a href="https://youtube.com/@indrafresh5234" target="_blank" class="w-12 h-12 rounded-xl bg-rose-500/10 border border-rose-500/30 text-rose-500 flex items-center justify-center hover:bg-rose-500 hover:text-cyber-bg transition-all hover:shadow-[0_0_15px_rgba(239,68,68,0.4)]">
                     <i class="fa-brands fa-youtube text-lg"></i>
                 </a>
@@ -380,7 +434,7 @@
         // =========================================================================
         // HUBUNGKAN DENGAN GOOGLE APPS SCRIPT
         // TEMPELKAN URL /exec ANDA DI SINI UNTUK PENYIMPANAN CLOUD PERMANEN:
-        const APPS_SCRIPT_URL = "https://script.google.com/macros/s/AKfycbwHPkaSnW8K8w_VmPMmJIBcZRbdYbHeK6JWYkchl_k8HXQ81rrrPdjuwjHd0N_jMeSx/exec";
+        const APPS_SCRIPT_URL = "TEMPEL_URL_EXEC_GOOGLE_APPS_SCRIPT_DI_SINI";
         // =========================================================================
 
         let lessons = [];
@@ -662,6 +716,6 @@
             loadAllLessons();
         };
     </script>
+<script>setTheme(savedTheme())</script>
 </body>
 </html>
-
